@@ -72,21 +72,24 @@ export const MAP_BUILDER_QUERY = {
     levels: LEVELS_RESOURCE,
 }
 
-// Programs and the feature type of their stages, for the events page
+// Programs with the feature type of their stages, enrollments and tracked
+// entity type, for the events page
 export const EVENT_PROGRAMS_QUERY = {
     programs: {
         resource: 'programs',
         params: {
-            fields: 'id,displayName~rename(name),programStages[id,displayName~rename(name),featureType]',
+            fields: 'id,displayName~rename(name),programType,featureType,trackedEntityType[id,featureType],programStages[id,displayName~rename(name),featureType]',
             order: 'displayName:asc',
             paging: false,
         },
     },
 }
 
+// The same org units as the analytics values: organisationUnits.geojson
+// would return the whole level, also outside the user's org units
 const BOUNDARIES_RESOURCE = {
-    resource: 'organisationUnits.geojson',
-    params: ({ level }) => ({ level }),
+    resource: 'geoFeatures',
+    params: ({ level }) => ({ ou: `ou:USER_ORGUNIT;LEVEL-${level}` }),
 }
 
 const FACILITIES_RESOURCE = {

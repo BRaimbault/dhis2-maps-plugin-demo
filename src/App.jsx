@@ -6,13 +6,16 @@ import { LevelsAndBoundaries } from './examples/api/01-LevelsAndBoundaries.jsx'
 import { GeoFeatures } from './examples/api/02-GeoFeatures.jsx'
 import { ValuesPerOrgUnit } from './examples/api/03-ValuesPerOrgUnit.jsx'
 import { LegendColors } from './examples/api/04-LegendColors.jsx'
-import { EventsWithCoordinates } from './examples/api/05-EventsWithCoordinates.jsx'
-import { FromOutsideAnApp } from './examples/api/06-FromOutsideAnApp.jsx'
-import { MapLibre } from './examples/libraries/01-MapLibre.jsx'
-import { Turf } from './examples/libraries/02-Turf.jsx'
-import { ChoosingALibrary } from './examples/libraries/03-ChoosingALibrary.jsx'
+import { EventsAndTrackedEntities } from './examples/api/05-EventsAndTrackedEntities.jsx'
+import { SavedMaps } from './examples/api/06-SavedMaps.jsx'
+import { SavingLocations } from './examples/api/07-SavingLocations.jsx'
+import { FromOutsideAnApp } from './examples/api/08-FromOutsideAnApp.jsx'
+import { ChoosingALibrary } from './examples/libraries/01-ChoosingALibrary.jsx'
+import { MapLibre } from './examples/libraries/02-MapLibre.jsx'
+import { Turf } from './examples/libraries/03-Turf.jsx'
 import {
     CONCEPTS_PATH,
+    FOLDERS_PATH,
     OVERVIEW_PATH,
     Overview,
 } from './examples/Overview.jsx'
@@ -41,16 +44,16 @@ export const getSections = () => [
 
 const getLibraryPages = () => [
     {
+        path: 'library-choosing',
+        label: i18n.t('Choosing a library'),
+        Page: ChoosingALibrary,
+    },
+    {
         path: 'library-maplibre',
         label: i18n.t('MapLibre GL JS'),
         Page: MapLibre,
     },
     { path: 'library-turf', label: i18n.t('Turf'), Page: Turf },
-    {
-        path: 'library-choosing',
-        label: i18n.t('Choosing a library'),
-        Page: ChoosingALibrary,
-    },
 ]
 
 const getApiPages = () => [
@@ -76,8 +79,18 @@ const getApiPages = () => [
     },
     {
         path: 'api-events',
-        label: i18n.t('Events with coordinates'),
-        Page: EventsWithCoordinates,
+        label: i18n.t('Events and tracked entities'),
+        Page: EventsAndTrackedEntities,
+    },
+    {
+        path: 'api-maps',
+        label: i18n.t('Saved maps'),
+        Page: SavedMaps,
+    },
+    {
+        path: 'api-saving',
+        label: i18n.t('Saving locations'),
+        Page: SavingLocations,
     },
     {
         path: 'api-outside-an-app',
@@ -136,6 +149,8 @@ const getPluginPages = () => [
 // The page is kept in the URL hash (#/map-by-id), so it survives a reload
 const getHashPath = () => window.location.hash.replace(/^#\/?/, '')
 
+const OVERVIEW_VIEWS = new Set([OVERVIEW_PATH, CONCEPTS_PATH, FOLDERS_PATH])
+
 const MyApp = () => {
     const [path, setPath] = useState(getHashPath)
 
@@ -186,9 +201,7 @@ const MyApp = () => {
                     <Overview
                         sections={sections}
                         view={
-                            path === CONCEPTS_PATH
-                                ? CONCEPTS_PATH
-                                : OVERVIEW_PATH
+                            OVERVIEW_VIEWS.has(path) ? path : OVERVIEW_PATH
                         }
                     />
                 )}

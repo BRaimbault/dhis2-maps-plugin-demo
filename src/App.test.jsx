@@ -4,7 +4,11 @@ import { CustomDataProvider } from '@dhis2/app-runtime'
 import React from 'react'
 import { createRoot } from 'react-dom/client'
 import App, { getSections } from './App.jsx'
-import { getConceptTree, getOverviewTree } from './examples/Overview.jsx'
+import {
+    getConceptTree,
+    getFolderTree,
+    getOverviewTree,
+} from './examples/Overview.jsx'
 
 // jsdom has neither WebGL nor the TextDecoder MapLibre needs on import
 jest.mock('maplibre-gl', () => ({ __esModule: true, default: {} }))
@@ -57,4 +61,11 @@ it('links concepts only to existing pages and README sections', () => {
         .filter((section) => section && !readmeSections.has(section))
     expect(missingPages).toEqual([])
     expect(missingSections).toEqual([])
+})
+
+it('links folders only to files and folders of this repository', () => {
+    const missing = getLinks(getFolderTree(getSections()))
+        .map((href) => href.split(/\/(?:tree|blob)\/main\//)[1])
+        .filter((file) => !fs.existsSync(path.join(__dirname, '..', file)))
+    expect(missing).toEqual([])
 })

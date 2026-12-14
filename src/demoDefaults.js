@@ -21,6 +21,10 @@ export const DEFAULT_FACILITY_GROUP_ID = 'CXw2yu5fodb'
 // coordinates
 export const DEFAULT_EVENT_PROGRAM_ID = 'eBAyeGv0exc'
 
+// Malaria focus investigation, a tracker program whose tracked entities
+// (focus areas) have polygons
+export const DEFAULT_TRACKER_PROGRAM_ID = 'M3xtLkYBlKI'
+
 // Expenditures: Expenses by districts (a column chart). Its period is a fixed
 // financial year, so it shows data on older copies of the database too.
 export const DEFAULT_VISUALIZATION_ID = 'U1sDUeIRYft'

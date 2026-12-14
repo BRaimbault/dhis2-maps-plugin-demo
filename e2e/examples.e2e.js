@@ -39,21 +39,26 @@ const EXAMPLES = [
     { path: 'external-layers', plugins: 2 },
 ]
 
-// The DHIS2 API pages and how many request cards each one shows
+// The DHIS2 API pages, how many request cards each one shows, and how many
+// of their results are drawn on a map
 const API_PAGES = [
-    { path: 'api-boundaries', cards: 3 },
-    { path: 'api-geofeatures', cards: 3 },
-    { path: 'api-values', cards: 2 },
-    { path: 'api-legends', cards: 2 },
-    { path: 'api-events', cards: 2 },
-    { path: 'api-outside-an-app', cards: 0 },
+    { path: 'api-boundaries', cards: 3, maps: 1 },
+    { path: 'api-geofeatures', cards: 3, maps: 2 },
+    { path: 'api-values', cards: 2, maps: 1 },
+    { path: 'api-legends', cards: 2, maps: 0 },
+    // The first page of tracker events and the default program's enrollments
+    // have no location to draw
+    { path: 'api-events', cards: 8, maps: 3 },
+    { path: 'api-maps', cards: 5, maps: 0 },
+    { path: 'api-saving', cards: 6, maps: 1 },
+    { path: 'api-outside-an-app', cards: 0, maps: 0 },
 ]
 
 // The Map libraries pages and how many MapLibre maps each one shows
 const LIBRARY_PAGES = [
+    { path: 'library-choosing', maps: 0 },
     { path: 'library-maplibre', maps: 1 },
     { path: 'library-turf', maps: 1 },
-    { path: 'library-choosing', maps: 0 },
 ]
 
 const EMPTY_STYLE = {
@@ -150,6 +155,11 @@ test('overview opens first and links every page', async ({ page }) => {
     ).toBeVisible()
     await fitWindowToMain(page, app)
     await saveScreenshot(app, 'overview-concepts')
+
+    await app.getByRole('radio', { name: 'By folder' }).click()
+    await expect(app.getByRole('link', { name: /^components\// })).toBeVisible()
+    await fitWindowToMain(page, app)
+    await saveScreenshot(app, 'overview-folders')
 })
 
 for (const { path: examplePath, plugins } of EXAMPLES) {
@@ -179,8 +189,8 @@ for (const { path: examplePath, plugins } of EXAMPLES) {
     })
 }
 
-for (const { path: examplePath, cards } of API_PAGES) {
-    test(`${examplePath} runs ${cards} request(s)`, async ({ page }) => {
+for (const { path: examplePath, cards, maps } of API_PAGES) {
+    test(`${examplePath} shows ${cards} request(s)`, async ({ page }) => {
         await page.goto(
             `${DHIS2_BASE_URL}/api/apps/maps-plugin-demo/index.html#/${examplePath}`
         )
@@ -189,15 +199,26 @@ for (const { path: examplePath, cards } of API_PAGES) {
         const cardLocator = app.locator('[data-test="api-request-card"]')
         await expect(cardLocator).toHaveCount(cards, { timeout: 30000 })
 
-        for (const card of await cardLocator.all()) {
+        // Writes that would change the server have no Run button
+        const runnableCards = cardLocator.filter({
+            has: app.getByRole('button', { name: 'Run' }),
+        })
+        for (const card of await runnableCards.all()) {
             await card.getByRole('button', { name: 'Run' }).click()
             await expect(
                 card.locator('[data-test="api-request-result"]')
             ).toBeVisible({ timeout: 60000 })
         }
+        await expect(app.locator('main canvas.maplibregl-canvas')).toHaveCount(
+            maps
+        )
+        if (maps) {
+            await page.waitForTimeout(3000)
+        }
 
         // Running a request scrolls the page down to its result
         await app.locator('main').evaluate((main) => main.scrollTo(0, 0))
+        await fitWindowToMain(page, app)
         await saveScreenshot(app, examplePath)
     })
 }

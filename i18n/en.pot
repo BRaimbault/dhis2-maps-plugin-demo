@@ -5,8 +5,8 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1)\n"
-"POT-Creation-Date: 2026-12-14T12:58:46.506Z\n"
-"PO-Revision-Date: 2026-12-14T12:58:46.507Z\n"
+"POT-Creation-Date: 2026-12-14T15:41:02.777Z\n"
+"PO-Revision-Date: 2026-12-14T15:41:02.777Z\n"
 
 msgid "Maps plugin"
 msgstr "Maps plugin"
@@ -17,14 +17,14 @@ msgstr "DHIS2 API"
 msgid "Map libraries"
 msgstr "Map libraries"
 
+msgid "Choosing a library"
+msgstr "Choosing a library"
+
 msgid "MapLibre GL JS"
 msgstr "MapLibre GL JS"
 
 msgid "Turf"
 msgstr "Turf"
-
-msgid "Choosing a library"
-msgstr "Choosing a library"
 
 msgid "Levels and boundaries"
 msgstr "Levels and boundaries"
@@ -38,8 +38,14 @@ msgstr "Values per org unit"
 msgid "Legend colors"
 msgstr "Legend colors"
 
-msgid "Events with coordinates"
-msgstr "Events with coordinates"
+msgid "Events and tracked entities"
+msgstr "Events and tracked entities"
+
+msgid "Saved maps"
+msgstr "Saved maps"
+
+msgid "Saving locations"
+msgstr "Saving locations"
 
 msgid "From outside an app"
 msgstr "From outside an app"
@@ -86,22 +92,43 @@ msgstr "Maps plugin demo"
 msgid "Overview"
 msgstr "Overview"
 
-msgid "Run"
-msgstr "Run"
-
-msgid "The server refused the request"
-msgstr "The server refused the request"
-
 msgid "Response"
 msgstr "Response"
+
+msgid "Total 0"
+msgstr "Total 0"
 
 msgid "Total {{count}}. The first one"
 msgid_plural "Total {{count}}. The first one"
 msgstr[0] "Total {{count}}. The first one"
 msgstr[1] "Total {{count}}. The first one"
 
+msgid "Run"
+msgstr "Run"
+
+msgid "The server refused the request"
+msgstr "The server refused the request"
+
 msgid "Code"
 msgstr "Code"
+
+msgid "API docs"
+msgstr "API docs"
+
+msgid "{{start}} to {{end}}"
+msgstr "{{start}} to {{end}}"
+
+msgid "Boundaries"
+msgstr "Boundaries"
+
+msgid "Values"
+msgstr "Values"
+
+msgid "Draw with MapLibre GL JS"
+msgstr "Draw with MapLibre GL JS"
+
+msgid "A thematic map in four steps"
+msgstr "A thematic map in four steps"
 
 msgid "The Maps plugin reported an error"
 msgstr "The Maps plugin reported an error"
@@ -153,6 +180,9 @@ msgstr "Your own clicks, drawing and analysis"
 
 msgid "Get the data from the DHIS2 API"
 msgstr "Get the data from the DHIS2 API"
+
+msgid "Save maps and locations"
+msgstr "Save maps and locations"
 
 msgid "Draw and analyse with map libraries"
 msgstr "Draw and analyse with map libraries"
@@ -229,6 +259,12 @@ msgstr "Data from the DHIS2 API"
 msgid "Boundaries, values, legends and events"
 msgstr "Boundaries, values, legends and events"
 
+msgid "Save to the DHIS2 API"
+msgstr "Save to the DHIS2 API"
+
+msgid "Maps, boundaries and event locations"
+msgstr "Maps, boundaries and event locations"
+
 msgid "MapLibre GL JS to draw"
 msgstr "MapLibre GL JS to draw"
 
@@ -271,6 +307,66 @@ msgstr "Compute off the main thread"
 msgid "Run heavy analysis in a Web Worker, or cache its results"
 msgstr "Run heavy analysis in a Web Worker, or cache its results"
 
+msgid "The pages"
+msgstr "The pages"
+
+msgid "Embed the Maps plugin, {{count}} pages"
+msgid_plural "Embed the Maps plugin, {{count}} pages"
+msgstr[0] "Embed the Maps plugin, {{count}} pages"
+msgstr[1] "Embed the Maps plugin, {{count}} pages"
+
+msgid "The DHIS2 API, {{count}} pages"
+msgid_plural "The DHIS2 API, {{count}} pages"
+msgstr[0] "The DHIS2 API, {{count}} pages"
+msgstr[1] "The DHIS2 API, {{count}} pages"
+
+msgid "Map libraries, {{count}} pages"
+msgid_plural "Map libraries, {{count}} pages"
+msgstr[0] "Map libraries, {{count}} pages"
+msgstr[1] "Map libraries, {{count}} pages"
+
+msgid "These mind maps"
+msgstr "These mind maps"
+
+msgid "Shared code"
+msgstr "Shared code"
+
+msgid "The plugin, request cards, a MapLibre map"
+msgstr "The plugin, request cards, a MapLibre map"
+
+msgid "Logic without UI, with its Jest tests"
+msgstr "Logic without UI, with its Jest tests"
+
+msgid "Saved map configs the tests check"
+msgstr "Saved map configs the tests check"
+
+msgid "The requests pages share"
+msgstr "The requests pages share"
+
+msgid "Ids from the Sierra Leone demo database"
+msgstr "Ids from the Sierra Leone demo database"
+
+msgid "The menu and its pages"
+msgstr "The menu and its pages"
+
+msgid "Tests and setup"
+msgstr "Tests and setup"
+
+msgid "Outside src"
+msgstr "Outside src"
+
+msgid "Playwright opens every page on an instance"
+msgstr "Playwright opens every page on an instance"
+
+msgid "Saved by that browser test"
+msgstr "Saved by that browser test"
+
+msgid "Files the app serves, such as catchments"
+msgstr "Files the app serves, such as catchments"
+
+msgid "App Platform settings"
+msgstr "App Platform settings"
+
 msgid "DHIS2 data on a map"
 msgstr "DHIS2 data on a map"
 
@@ -295,11 +391,42 @@ msgstr ""
 "Draw your own map when the app needs its own clicks, drawing or analysis, "
 "from the DHIS2 API with a map library."
 
+msgid "Training material, coded with AI"
+msgstr "Training material, coded with AI"
+
 msgid "By page"
 msgstr "By page"
 
 msgid "By concept"
 msgstr "By concept"
+
+msgid "By folder"
+msgstr "By folder"
+
+msgid ""
+"Every org unit at the level, from the root, or under the org units named "
+"with parent. The user’s org units don’t limit it."
+msgstr ""
+"Every org unit at the level, from the root, or under the org units named "
+"with parent. The user’s org units don’t limit it."
+
+msgid "GeoJSON, with name, code, level, parent and groups. Ready for a map library."
+msgstr "GeoJSON, with name, code, level, parent and groups. Ready for a map library."
+
+msgid "Fixed boundaries, such as the whole country."
+msgstr "Fixed boundaries, such as the whole country."
+
+msgid "Any metadata filter, such as level, parent, path or group."
+msgstr "Any metadata filter, such as level, parent, path or group."
+
+msgid "The fields asked for, with the geometry as GeoJSON in each org unit."
+msgstr "The fields asked for, with the geometry as GeoJSON in each org unit."
+
+msgid "The app also needs other org unit fields."
+msgstr "The app also needs other org unit fields."
+
+msgid "Short keys and coordinates as text, to convert to GeoJSON."
+msgstr "Short keys and coordinates as text, to convert to GeoJSON."
 
 msgid ""
 "The levels of the org unit tree, and the boundaries of the org units at one "
@@ -325,6 +452,28 @@ msgstr ""
 msgid "When to use the API directly"
 msgstr "When to use the API directly"
 
+msgid "Three requests for boundaries"
+msgstr "Three requests for boundaries"
+
+msgid "Request"
+msgstr "Request"
+
+msgid "Which org units"
+msgstr "Which org units"
+
+msgid "Returns"
+msgstr "Returns"
+
+msgid "Use it for"
+msgstr "Use it for"
+
+msgid ""
+"This page runs the first two. Org units as Maps loads them runs the third, "
+"which Values per org unit and the MapLibre GL JS page use."
+msgstr ""
+"This page runs the first two. Org units as Maps loads them runs the third, "
+"which Values per org unit and the MapLibre GL JS page use."
+
 msgid "Org unit levels"
 msgstr "Org unit levels"
 
@@ -338,15 +487,24 @@ msgstr ""
 msgid "Org unit level"
 msgstr "Org unit level"
 
+msgid ""
+"The two requests below return every org unit at this level, such as all "
+"districts."
+msgstr ""
+"The two requests below return every org unit at this level, such as all "
+"districts."
+
 msgid "Boundaries as GeoJSON"
 msgstr "Boundaries as GeoJSON"
 
 msgid ""
 "A GeoJSON FeatureCollection of the org units at the level, with their name, "
-"code, level, parent and groups. Hand it to a map library as it is."
+"code, level, parent and groups. Hand it to a map library as it is, as the "
+"map below does."
 msgstr ""
 "A GeoJSON FeatureCollection of the org units at the level, with their name, "
-"code, level, parent and groups. Hand it to a map library as it is."
+"code, level, parent and groups. Hand it to a map library as it is, as the "
+"map below does."
 
 msgid "Boundaries as metadata"
 msgstr "Boundaries as metadata"
@@ -358,6 +516,27 @@ msgstr ""
 "The same org units as metadata, with the fields you ask for and their "
 "geometry. Use it when the app also needs other org unit fields."
 
+msgid "Org unit id"
+msgstr "Org unit id"
+
+msgid "Org unit code"
+msgstr "Org unit code"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Level"
+msgstr "Level"
+
+msgid "Coordinates as text, to parse with JSON.parse"
+msgstr "Coordinates as text, to parse with JSON.parse"
+
+msgid "Parent id"
+msgstr "Parent id"
+
+msgid "Parent name"
+msgstr "Parent name"
+
 msgid ""
 "The org units of an area at a level, or in a group, with the short fields "
 "the Maps app draws."
@@ -373,17 +552,38 @@ msgstr ""
 "and LEVEL-3."
 
 msgid ""
-"The server returns na (name), le (level), ty (1 point, 2 polygon) and co, "
-"the coordinates as text."
+"The server returns short keys, explained below, with the coordinates as "
+"text."
 msgstr ""
-"The server returns na (name), le (level), ty (1 point, 2 polygon) and co, "
-"the coordinates as text."
+"The server returns short keys, explained below, with the coordinates as "
+"text."
+
+msgid "What each key holds"
+msgstr "What each key holds"
+
+msgid "Key"
+msgstr "Key"
+
+msgid "Meaning"
+msgstr "Meaning"
+
+msgid "Example"
+msgstr "Example"
 
 msgid "Area"
 msgstr "Area"
 
+msgid "Every request looks inside it"
+msgstr "Every request looks inside it"
+
+msgid "For the first and the last request"
+msgstr "For the first and the last request"
+
 msgid "Org unit group"
 msgstr "Org unit group"
+
+msgid "For the second request"
+msgstr "For the second request"
 
 msgid "Org units at a level"
 msgstr "Org units at a level"
@@ -410,6 +610,39 @@ msgstr ""
 msgid "Converted to GeoJSON"
 msgstr "Converted to GeoJSON"
 
+msgid "Data items"
+msgstr "Data items"
+
+msgid "Data elements, indicators, program indicators, reporting rates"
+msgstr "Data elements, indicators, program indicators, reporting rates"
+
+msgid "One value per org unit and period"
+msgstr "One value per org unit and period"
+
+msgid "Yes, summed or averaged over the org units below and the period"
+msgstr "Yes, summed or averaged over the org units below and the period"
+
+msgid "Up to date"
+msgstr "Up to date"
+
+msgid "As of the last analytics tables export, a scheduled job"
+msgstr "As of the last analytics tables export, a scheduled job"
+
+msgid "Immediately"
+msgstr "Immediately"
+
+msgid "Speed"
+msgstr "Speed"
+
+msgid "Fast at any level, from prepared tables"
+msgstr "Fast at any level, from prepared tables"
+
+msgid "Slower as the org units below add up"
+msgstr "Slower as the org units below add up"
+
+msgid "No data"
+msgstr "No data"
+
 msgid ""
 "The value of an indicator for a period in each org unit at a level, and on "
 "its boundary."
@@ -418,11 +651,11 @@ msgstr ""
 "its boundary."
 
 msgid ""
-"The app asks analytics for one value per org unit, then joins the values to "
-"the boundaries by id."
+"The app asks analytics for one value per org unit, and geoFeatures for the "
+"boundaries of the same org units, then joins them by id."
 msgstr ""
-"The app asks analytics for one value per org unit, then joins the values to "
-"the boundaries by id."
+"The app asks analytics for one value per org unit, and geoFeatures for the "
+"boundaries of the same org units, then joins them by id."
 
 msgid "The server returns values as text, and no row for an org unit without data."
 msgstr "The server returns values as text, and no row for an org unit without data."
@@ -436,6 +669,9 @@ msgstr "No indicators found"
 msgid "Period"
 msgstr "Period"
 
+msgid "A value and a boundary for every org unit at this level under yours"
+msgstr "A value and a boundary for every org unit at this level under yours"
+
 msgid "Values from analytics"
 msgstr "Values from analytics"
 
@@ -443,13 +679,26 @@ msgid "Values joined to the boundaries"
 msgstr "Values joined to the boundaries"
 
 msgid ""
-"Both requests, with each value added to the feature of its org unit as "
-"properties.value (joinAnalyticsValues). A map library colors the features "
-"from it."
+"The values, and the boundaries of the same org units from geoFeatures with "
+"the same ou, converted to GeoJSON. Each value is added to the feature of "
+"its org unit as properties.value (joinAnalyticsValues). The map colors the "
+"features from it in five equal intervals, as the Maps app does for a data "
+"item without a legend set."
 msgstr ""
-"Both requests, with each value added to the feature of its org unit as "
-"properties.value (joinAnalyticsValues). A map library colors the features "
-"from it."
+"The values, and the boundaries of the same org units from geoFeatures with "
+"the same ou, converted to GeoJSON. Each value is added to the feature of "
+"its org unit as properties.value (joinAnalyticsValues). The map colors the "
+"features from it in five equal intervals, as the Maps app does for a data "
+"item without a legend set."
+
+msgid "Analytics or data as captured"
+msgstr "Analytics or data as captured"
+
+msgid "Analytics"
+msgstr "Analytics"
+
+msgid "Data as captured"
+msgstr "Data as captured"
 
 msgid ""
 "The legend classes and colors an administrator set for an indicator, and "
@@ -477,20 +726,22 @@ msgstr "Legend set of an indicator"
 
 msgid ""
 "The indicator with its legend sets, each with classes from a start value to "
-"an end value and a color. An indicator without one returns an empty list."
+"an end value and a color, drawn here as swatches. An indicator without one "
+"returns an empty list."
 msgstr ""
 "The indicator with its legend sets, each with classes from a start value to "
-"an end value and a color. An indicator without one returns an empty list."
+"an end value and a color, drawn here as swatches. An indicator without one "
+"returns an empty list."
 
 msgid "All legend sets"
 msgstr "All legend sets"
 
 msgid ""
 "Every legend set on the server, for an app that lets users pick one, as the "
-"Maps app does."
+"Maps app does. The swatches show the first one."
 msgstr ""
 "Every legend set on the server, for an app that lets users pick one, as the "
-"Maps app does."
+"Maps app does. The swatches show the first one."
 
 msgid "Last 5 years"
 msgstr "Last 5 years"
@@ -504,55 +755,302 @@ msgstr "This year"
 msgid "Last 12 months"
 msgstr "Last 12 months"
 
-msgid ""
-"The events of a program stage that store a point, and their number per org "
-"unit."
-msgstr ""
-"The events of a program stage that store a point, and their number per org "
-"unit."
+msgid "Requests"
+msgstr "Requests"
+
+msgid "Only records with a location"
+msgstr "Only records with a location"
+
+msgid "Counts and clusters"
+msgstr "Counts and clusters"
+
+msgid "Per org unit and period, and clusters of nearby events for large numbers"
+msgstr "Per org unit and period, and clusters of nearby events for large numbers"
+
+msgid "Confidentiality"
+msgstr "Confidentiality"
 
 msgid ""
-"The app asks event analytics for events with coordinates, a page at a time, "
-"or for counts."
+"Counts and clusters show no single record. Records come from the user’s "
+"data output and analysis org units."
 msgstr ""
-"The app asks event analytics for events with coordinates, a page at a time, "
-"or for counts."
+"Counts and clusters show no single record. Records come from the user’s "
+"data output and analysis org units."
+
+msgid "Fast for many records, from prepared tables"
+msgstr "Fast for many records, from prepared tables"
+
+msgid "Geometry"
+msgstr "Geometry"
+
+msgid "GeoJSON text, with 6 decimals. WKT for tracked entities."
+msgstr "GeoJSON text, with 6 decimals. WKT for tracked entities."
+
+msgid "A GeoJSON object, as stored"
+msgstr "A GeoJSON object, as stored"
 
 msgid ""
-"The server returns rows with named columns, among them geometry, longitude "
-"and latitude."
+"The Maps app reads events and tracked entities from analytics. The tracker "
+"API returns them as captured."
 msgstr ""
-"The server returns rows with named columns, among them geometry, longitude "
-"and latitude."
+"The Maps app reads events and tracked entities from analytics. The tracker "
+"API returns them as captured."
 
-msgid "Program"
-msgstr "Program"
+msgid "Data as captured, tracker API"
+msgstr "Data as captured, tracker API"
 
-msgid ""
-"Programs with a stage whose events store a point. Requests use the first "
-"such stage."
-msgstr ""
-"Programs with a stage whose events store a point. Requests use the first "
-"such stage."
-
-msgid ""
-"The events under the user’s org units with a location, 100 per page, shown "
-"here with each row keyed by its header. Some events have [0, 0] as "
-"location, which the app should leave out."
-msgstr ""
-"The events under the user’s org units with a location, 100 per page, shown "
-"here with each row keyed by its header. Some events have [0, 0] as "
-"location, which the app should leave out."
+msgid "Events with a location"
+msgstr "Events with a location"
 
 msgid "Events per org unit"
 msgstr "Events per org unit"
 
 msgid ""
 "The number of events in each org unit at level 2 (LEVEL-2), with or without "
-"a location, as rows of org unit id and count."
+"a location, as rows of org unit id (ou) and count (value)."
 msgstr ""
 "The number of events in each org unit at level 2 (LEVEL-2), with or without "
-"a location, as rows of org unit id and count."
+"a location, as rows of org unit id (ou) and count (value)."
+
+msgid "Number of events and their extent"
+msgstr "Number of events and their extent"
+
+msgid "Clusters of nearby events"
+msgstr "Clusters of nearby events"
+
+msgid ""
+"Groups of nearby events with their count, center and extent. The Maps app "
+"asks for them per map tile, with the tile’s box (bbox) and a cluster size "
+"that follows the zoom; this request covers the world."
+msgstr ""
+"Groups of nearby events with their count, center and extent. The Maps app "
+"asks for them per map tile, with the tile’s box (bbox) and a cluster size "
+"that follows the zoom; this request covers the world."
+
+msgid "Events as captured"
+msgstr "Events as captured"
+
+msgid "Enrollments with a location"
+msgstr "Enrollments with a location"
+
+msgid ""
+"The enrollments of the program with a location, as rows keyed by header, "
+"with geometry as GeoJSON text. A program whose enrollments store no "
+"location returns none."
+msgstr ""
+"The enrollments of the program with a location, as rows keyed by header, "
+"with geometry as GeoJSON text. A program whose enrollments store no "
+"location returns none."
+
+msgid "Tracked entities with a location"
+msgstr "Tracked entities with a location"
+
+msgid ""
+"The tracked entities of the program with a location (geometryOnly), as rows "
+"keyed by header. Their geometry is WKT text, such as "
+"SRID=4326;POLYGON((…)), for a library such as wellknown to convert."
+msgstr ""
+"The tracked entities of the program with a location (geometryOnly), as rows "
+"keyed by header. Their geometry is WKT text, such as "
+"SRID=4326;POLYGON((…)), for a library such as wellknown to convert."
+
+msgid "Tracked entities as captured"
+msgstr "Tracked entities as captured"
+
+msgid ""
+"The same tracked entities from the tracker API, with their enrollments, "
+"each geometry a GeoJSON object. The map draws the tracked entities of this "
+"page that have one."
+msgstr ""
+"The same tracked entities from the tracker API, with their enrollments, "
+"each geometry a GeoJSON object. The map draws the tracked entities of this "
+"page that have one."
+
+msgid ""
+"The locations of events, enrollments and tracked entities, and the number "
+"of events per org unit."
+msgstr ""
+"The locations of events, enrollments and tracked entities, and the number "
+"of events per org unit."
+
+msgid "The app reads them from analytics, or as captured from the tracker API."
+msgstr "The app reads them from analytics, or as captured from the tracker API."
+
+msgid "Analytics sends each geometry as text, the tracker API as a GeoJSON object."
+msgstr "Analytics sends each geometry as text, the tracker API as a GeoJSON object."
+
+msgid "Events"
+msgstr "Events"
+
+msgid "Program"
+msgstr "Program"
+
+msgid "For the analytics requests"
+msgstr "For the analytics requests"
+
+msgid ""
+"Programs with a stage whose events store a point or a polygon. Requests use "
+"the first such stage."
+msgstr ""
+"Programs with a stage whose events store a point or a polygon. Requests use "
+"the first such stage."
+
+msgid "Enrollments and tracked entities"
+msgstr "Enrollments and tracked entities"
+
+msgid "Tracker program"
+msgstr "Tracker program"
+
+msgid "Tracker programs whose enrollments or tracked entities store a location."
+msgstr "Tracker programs whose enrollments or tracked entities store a location."
+
+msgid "Tracker API docs"
+msgstr "Tracker API docs"
+
+msgid "The maps users saved in the Maps app, and how an app reads and saves one."
+msgstr "The maps users saved in the Maps app, and how an app reads and saves one."
+
+msgid ""
+"A map holds a basemap, a position and its layers (mapViews), each with the "
+"dimensions of an analytics request."
+msgstr ""
+"A map holds a basemap, a position and its layers (mapViews), each with the "
+"dimensions of an analytics request."
+
+msgid ""
+"The metadata import checks a new map without saving it when asked only to "
+"validate."
+msgstr ""
+"The metadata import checks a new map without saving it when asked only to "
+"validate."
+
+msgid "Maps the user can see"
+msgstr "Maps the user can see"
+
+msgid ""
+"The id and name of every map shared with the user. The Maps plugin opens "
+"one by its id."
+msgstr ""
+"The id and name of every map shared with the user. The Maps plugin opens "
+"one by its id."
+
+msgid "One map with its layers"
+msgstr "One map with its layers"
+
+msgid ""
+"The position and layers of the map. Each layer has a type (thematic, "
+"facility, event…) and its data item (dx), org units (ou) and period (pe) in "
+"columns, rows and filters, as in an analytics request. Maps saved by older "
+"versions add a number to the type (thematic1), which the Maps app drops "
+"when it opens them."
+msgstr ""
+"The position and layers of the map. Each layer has a type (thematic, "
+"facility, event…) and its data item (dx), org units (ou) and period (pe) in "
+"columns, rows and filters, as in an analytics request. Maps saved by older "
+"versions add a number to the type (thematic1), which the Maps app drops "
+"when it opens them."
+
+msgid "Check a new map without saving it"
+msgstr "Check a new map without saving it"
+
+msgid ""
+"The metadata import with importMode=VALIDATE runs every check and reports "
+"what it would create, here one map, without saving anything."
+msgstr ""
+"The metadata import with importMode=VALIDATE runs every check and reports "
+"what it would create, here one map, without saving anything."
+
+msgid "Save a new map"
+msgstr "Save a new map"
+
+msgid "Save changes to a map"
+msgstr "Save changes to a map"
+
+msgid ""
+"The app sends GeoJSON to the org unit geometry import (2.39 and later), or "
+"to the tracker import."
+msgstr ""
+"The app sends GeoJSON to the org unit geometry import (2.39 and later), or "
+"to the tracker import."
+
+msgid ""
+"This page runs only requests that change nothing. The others are shown with "
+"their body."
+msgstr ""
+"This page runs only requests that change nothing. The others are shown with "
+"their body."
+
+msgid "Try writes on a server of your own"
+msgstr "Try writes on a server of your own"
+
+msgid ""
+"The geometry import has a dryRun parameter, but on 2.43.3 it saved the "
+"geometry anyway. The tracker import’s importMode=VALIDATE saves nothing."
+msgstr ""
+"The geometry import has a dryRun parameter, but on 2.43.3 it saved the "
+"geometry anyway. The tracker import’s importMode=VALIDATE saves nothing."
+
+msgid "Org unit boundaries and locations"
+msgstr "Org unit boundaries and locations"
+
+msgid "Boundaries of many org units"
+msgstr "Boundaries of many org units"
+
+msgid ""
+"A FeatureCollection, each feature with the id of its org unit. Its geometry "
+"replaces the boundary, and a null geometry clears it. The report counts the "
+"org units imported, updated, ignored and deleted."
+msgstr ""
+"A FeatureCollection, each feature with the id of its org unit. Its geometry "
+"replaces the boundary, and a null geometry clears it. The report counts the "
+"org units imported, updated, ignored and deleted."
+
+msgid "Boundaries matched by code"
+msgstr "Boundaries matched by code"
+
+msgid "The location of one org unit"
+msgstr "The location of one org unit"
+
+msgid "One geometry for one org unit, such as the point of a facility."
+msgstr "One geometry for one org unit, such as the point of a facility."
+
+msgid "A catchment area, beside the boundary"
+msgstr "A catchment area, beside the boundary"
+
+msgid ""
+"An org unit attribute of value type GeoJSON holds a second geometry, such "
+"as the area a facility serves. In the Maps app, thematic, boundary, "
+"facility and Earth Engine layers draw it with Use associated geometry."
+msgstr ""
+"An org unit attribute of value type GeoJSON holds a second geometry, such "
+"as the area a facility serves. In the Maps app, thematic, boundary, "
+"facility and Earth Engine layers draw it with Use associated geometry."
+
+msgid "Save catchment areas"
+msgstr "Save catchment areas"
+
+msgid "Read catchment areas"
+msgstr "Read catchment areas"
+
+msgid "The location of an event"
+msgstr "The location of an event"
+
+msgid "Move an event, validated only"
+msgstr "Move an event, validated only"
+
+msgid ""
+"The event with its id, program, stage, org unit, date and new geometry, "
+"sent with importStrategy=UPDATE. importMode=VALIDATE runs every check and "
+"saves nothing; without it, the event moves. Enrollments and tracked "
+"entities take a geometry the same way."
+msgstr ""
+"The event with its id, program, stage, org unit, date and new geometry, "
+"sent with importStrategy=UPDATE. importMode=VALIDATE runs every check and "
+"saves nothing; without it, the event moves. Enrollments and tracked "
+"entities take a geometry the same way."
+
+msgid "Tracker import docs"
+msgstr "Tracker import docs"
 
 msgid "The same requests from a web page or a server that is not a DHIS2 app."
 msgstr "The same requests from a web page or a server that is not a DHIS2 app."
@@ -612,87 +1110,6 @@ msgstr ""
 
 msgid "System settings"
 msgstr "System settings"
-
-msgid "{{start}} to {{end}}"
-msgstr "{{start}} to {{end}}"
-
-msgid "No data"
-msgstr "No data"
-
-msgid ""
-"The value of an indicator in each org unit, colored by its legend, with "
-"facilities, drawn without the plugin."
-msgstr ""
-"The value of an indicator in each org unit, colored by its legend, with "
-"facilities, drawn without the plugin."
-
-msgid ""
-"The app loads boundaries, values, legend set and facilities with the "
-"requests of the DHIS2 API section."
-msgstr ""
-"The app loads boundaries, values, legend set and facilities with the "
-"requests of the DHIS2 API section."
-
-msgid ""
-"MapLibre GL JS draws them with WebGL on the Maps app basemap. Click an org "
-"unit to see its value."
-msgstr ""
-"MapLibre GL JS draws them with WebGL on the Maps app basemap. Click an org "
-"unit to see its value."
-
-msgid "When to draw your own map"
-msgstr "When to draw your own map"
-
-msgid ""
-"Start with the Maps plugin. When it doesn’t give your app enough "
-"flexibility, such as its own interactions or analysis on click, draw the "
-"map with these libraries and the requests of the DHIS2 API section."
-msgstr ""
-"Start with the Maps plugin. When it doesn’t give your app enough "
-"flexibility, such as its own interactions or analysis on click, draw the "
-"map with these libraries and the requests of the DHIS2 API section."
-
-msgid "Could not load the map data"
-msgstr "Could not load the map data"
-
-msgid "{{start}} to {{end}} km"
-msgstr "{{start}} to {{end}} km"
-
-msgid "Over {{distance}} km"
-msgstr "Over {{distance}} km"
-
-msgid ""
-"Bands of distance to the nearest facility of a group. Click the map for the "
-"exact distance from any point."
-msgstr ""
-"Bands of distance to the nearest facility of a group. Click the map for the "
-"exact distance from any point."
-
-msgid ""
-"Computing the bands for a group pauses the page. To keep the demo simple, "
-"it uses no Web Worker or cache."
-msgstr ""
-"Computing the bands for a group pauses the page. To keep the demo simple, "
-"it uses no Web Worker or cache."
-
-msgid ""
-"Turf measures straight-line distances, not along roads, on a 3 km grid for "
-"the bands and exactly on each click."
-msgstr ""
-"Turf measures straight-line distances, not along roads, on a 3 km grid for "
-"the bands and exactly on each click."
-
-msgid "Facilities"
-msgstr "Facilities"
-
-msgid "{{name}} is the nearest facility, {{distance}} km in a straight line."
-msgstr "{{name}} is the nearest facility, {{distance}} km in a straight line."
-
-msgid "Click anywhere on the map."
-msgstr "Click anywhere on the map."
-
-msgid "Could not load the facilities"
-msgstr "Could not load the facilities"
 
 msgid "Draw the map"
 msgstr "Draw the map"
@@ -1129,9 +1546,6 @@ msgstr ""
 msgid "Library"
 msgstr "Library"
 
-msgid "Use it for"
-msgstr "Use it for"
-
 msgid "In a DHIS2 app"
 msgstr "In a DHIS2 app"
 
@@ -1140,6 +1554,81 @@ msgstr "Terms"
 
 msgid "Downloads a week"
 msgstr "Downloads a week"
+
+msgid ""
+"The value of an indicator in each org unit, colored by its legend, with "
+"facilities, drawn without the plugin."
+msgstr ""
+"The value of an indicator in each org unit, colored by its legend, with "
+"facilities, drawn without the plugin."
+
+msgid ""
+"The app loads boundaries, values, legend set and facilities with the "
+"requests of the DHIS2 API section."
+msgstr ""
+"The app loads boundaries, values, legend set and facilities with the "
+"requests of the DHIS2 API section."
+
+msgid ""
+"MapLibre GL JS draws them with WebGL on the Maps app basemap. Click an org "
+"unit to see its value."
+msgstr ""
+"MapLibre GL JS draws them with WebGL on the Maps app basemap. Click an org "
+"unit to see its value."
+
+msgid "When to draw your own map"
+msgstr "When to draw your own map"
+
+msgid ""
+"Start with the Maps plugin. When it doesn’t give your app enough "
+"flexibility, such as its own interactions or analysis on click, draw the "
+"map with these libraries and the requests of the DHIS2 API section."
+msgstr ""
+"Start with the Maps plugin. When it doesn’t give your app enough "
+"flexibility, such as its own interactions or analysis on click, draw the "
+"map with these libraries and the requests of the DHIS2 API section."
+
+msgid "Could not load the map data"
+msgstr "Could not load the map data"
+
+msgid "{{start}} to {{end}} km"
+msgstr "{{start}} to {{end}} km"
+
+msgid "Over {{distance}} km"
+msgstr "Over {{distance}} km"
+
+msgid ""
+"Bands of distance to the nearest facility of a group. Click the map for the "
+"exact distance from any point."
+msgstr ""
+"Bands of distance to the nearest facility of a group. Click the map for the "
+"exact distance from any point."
+
+msgid ""
+"Computing the bands for a group pauses the page. To keep the demo simple, "
+"it uses no Web Worker or cache."
+msgstr ""
+"Computing the bands for a group pauses the page. To keep the demo simple, "
+"it uses no Web Worker or cache."
+
+msgid ""
+"Turf measures straight-line distances, not along roads, on a 3 km grid for "
+"the bands and exactly on each click."
+msgstr ""
+"Turf measures straight-line distances, not along roads, on a 3 km grid for "
+"the bands and exactly on each click."
+
+msgid "Facilities"
+msgstr "Facilities"
+
+msgid "{{name}} is the nearest facility, {{distance}} km in a straight line."
+msgstr "{{name}} is the nearest facility, {{distance}} km in a straight line."
+
+msgid "Click anywhere on the map."
+msgstr "Click anywhere on the map."
+
+msgid "Could not load the facilities"
+msgstr "Could not load the facilities"
 
 msgid "A saved map, any layer type, rendered by the Maps app plugin."
 msgstr "A saved map, any layer type, rendered by the Maps app plugin."
@@ -1571,13 +2060,17 @@ msgstr "Last quarter"
 msgid "Quarter {{quarter}} {{year}}"
 msgstr "Quarter {{quarter}} {{year}}"
 
-msgctxt "ORGUNIT)."
+msgctxt ""
+"ORGUNIT). The server sends each row as a list in the order of its headers; "
+"here each row is keyed by its header."
 msgid ""
-"Rows of data item, org unit id and value, for the org units at the level "
-"under the user’s org units (USER"
+"Rows of data item (dx), org unit id (ou) and value, for the org units at "
+"the level under the user’s org units (USER"
 msgstr ""
-"Rows of data item, org unit id and value, for the org units at the level "
-"under the user’s org units (USER_ORGUNIT)."
+"Rows of data item (dx), org unit id (ou) and value, for the org units at "
+"the level under the user’s org units (USER_ORGUNIT). The server sends each "
+"row as a list in the order of its headers; here each row is keyed by its "
+"header."
 
 msgctxt "Application title"
 msgid "__MANIFEST_APP_TITLE"

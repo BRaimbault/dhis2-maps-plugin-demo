@@ -443,7 +443,7 @@ export const ChoosingALibrary = () => (
                 'This app draws with MapLibre GL JS and measures with Turf, the two libraries the Maps app builds on.'
             ),
         ]}
-        file="libraries/03-ChoosingALibrary.jsx"
+        file="libraries/01-ChoosingALibrary.jsx"
     >
         <NoticeBox title={i18n.t('In short')} className={classes.note}>
             <ul className={classes.noticeList}>

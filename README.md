@@ -2,7 +2,10 @@
 
 A DHIS2 app that shows what another app can do with the **DHIS2 Maps app plugin**: render saved maps, filter them like a dashboard, resize them, choose their controls, build a map that was never saved, show a chart as a map, change layers from the host page, show Earth Engine population per org unit, draw buffer rings around facilities, and add your own tile and GeoJSON layers.
 
-The plugin is the main focus. When it doesn't give an app enough flexibility, two more sections show how to draw your own map: the **DHIS2 API** requests that load boundaries, values, legends and events, and two **map libraries**, MapLibre GL JS and Turf.
+The plugin is the main focus. When it doesn't give an app enough flexibility, two more sections show how to draw your own map: the **DHIS2 API** requests that load boundaries, values, legends, events and tracked entities, and save maps and locations, and two **map libraries**, MapLibre GL JS and Turf.
+
+> [!NOTE]
+> This app was coded with AI and is built only as training material. It is not a supported DHIS2 product: check the code before reusing it.
 
 ![A thematic map built in code and rendered by the Maps plugin](docs/screenshots/build-map-in-code.png)
 
@@ -25,7 +28,7 @@ There are two ways to show DHIS2 data on a map in your own app:
 - **Embed the Maps plugin** when the Maps app's layers, legends and popups are enough. It is the main focus of this guide: start here.
 - **Draw your own map** when the app needs its own clicks, drawing or analysis: load the data from the DHIS2 API and draw it with a map library. The plugin tells the app nothing about clicks, has no drawing tool and can't export a map with its legend ([Export, clicks and drawing](#export-clicks-and-drawing)).
 
-The app opens on an Overview of its pages, by page or by concept.
+The app opens on an Overview of its pages, by page, by concept or by folder.
 
 ![Overview: the pages grouped by the two ways to map DHIS2 data](docs/screenshots/overview.png)
 

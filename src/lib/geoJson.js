@@ -26,6 +26,50 @@ export const geoFeaturesToGeoJson = (geoFeatures) => ({
         }),
 })
 
+const isAtZero = ({ type, coordinates }) =>
+    type === 'Point' && coordinates[0] === 0 && coordinates[1] === 0
+
+// Event or enrollment rows keyed by header (their id, ouname, geometry as
+// GeoJSON text) as a FeatureCollection, without those that have no location
+// or [0, 0]
+export const analyticsRowsToGeoJson = (rows, idKey) => ({
+    type: 'FeatureCollection',
+    features: rows
+        .filter((row) => row.geometry)
+        .map((row) => ({
+            type: 'Feature',
+            id: row[idKey],
+            properties: { id: row[idKey], orgUnitName: row.ouname },
+            geometry: JSON.parse(row.geometry),
+        }))
+        .filter((feature) => !isAtZero(feature.geometry)),
+})
+
+// Event clusters keyed by header (count, center as GeoJSON text) as a
+// FeatureCollection of their centers
+export const clusterRowsToGeoJson = (rows) => ({
+    type: 'FeatureCollection',
+    features: rows.map(({ count, center }) => ({
+        type: 'Feature',
+        properties: { count: Number(count) },
+        geometry: JSON.parse(center),
+    })),
+})
+
+// Tracker API items (events, enrollments, tracked entities), whose geometry
+// is a GeoJSON object, as a FeatureCollection of those that have one
+export const trackerItemsToGeoJson = (items, idKey) => ({
+    type: 'FeatureCollection',
+    features: items
+        .filter((item) => item.geometry)
+        .map((item) => ({
+            type: 'Feature',
+            id: item[idKey],
+            properties: { id: item[idKey] },
+            geometry: item.geometry,
+        })),
+})
+
 // Analytics values ({ headers, rows }) added to the features of their org
 // unit as properties.value; features without a value get none
 export const joinAnalyticsValues = (featureCollection, analytics) => {

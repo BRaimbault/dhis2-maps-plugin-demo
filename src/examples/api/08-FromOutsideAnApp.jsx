@@ -43,7 +43,7 @@ export const FromOutsideAnApp = () => (
                 'The server accepts a personal access token, and pages on another domain only if it allows that domain.'
             ),
         ]}
-        file="api/06-FromOutsideAnApp.jsx"
+        file="api/08-FromOutsideAnApp.jsx"
     >
         <section className={classes.section}>
             <h2 className={classes.sectionTitle}>

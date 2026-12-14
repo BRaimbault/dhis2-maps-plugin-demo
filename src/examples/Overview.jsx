@@ -1,5 +1,5 @@
 import i18n from '@dhis2/d2-i18n'
-import { SegmentedControl } from '@dhis2/ui'
+import { NoticeBox, SegmentedControl } from '@dhis2/ui'
 import PropTypes from 'prop-types'
 import React from 'react'
 import { ExamplePage } from '../components/ExamplePage.jsx'
@@ -8,6 +8,7 @@ import classes from './examples.module.css'
 
 export const OVERVIEW_PATH = 'overview'
 export const CONCEPTS_PATH = 'overview-concepts'
+export const FOLDERS_PATH = 'overview-folders'
 
 const README_URL = 'https://github.com/BRaimbault/dhis2-maps-plugin-demo'
 const OPEN_GEO_SERVICE_URL = 'https://open-geo-service.dhis2.org/'
@@ -62,8 +63,12 @@ const getGroups = () => [
                 ],
             },
             {
+                label: i18n.t('Save maps and locations'),
+                paths: ['api-maps', 'api-saving'],
+            },
+            {
                 label: i18n.t('Draw and analyse with map libraries'),
-                paths: ['library-maplibre', 'library-turf', 'library-choosing'],
+                paths: ['library-choosing', 'library-maplibre', 'library-turf'],
             },
         ],
     },
@@ -178,6 +183,11 @@ const getConcepts = () => [
                 path: 'api-boundaries',
             },
             {
+                label: i18n.t('Save to the DHIS2 API'),
+                note: i18n.t('Maps, boundaries and event locations'),
+                path: 'api-saving',
+            },
+            {
                 label: i18n.t('MapLibre GL JS to draw'),
                 note: i18n.t(
                     'What the Maps app uses, open source, no account needed'
@@ -231,6 +241,137 @@ const getConceptHref = ({ path, readme, url }) => {
     return readme ? `${README_URL}#${readme}` : url
 }
 
+// API and library page paths start with api- and library-, plugin pages have
+// no prefix
+const getPageCounts = (sections) => {
+    const paths = sections.flatMap(({ pages }) =>
+        pages.map(({ path }) => path)
+    )
+    const countStartingWith = (prefix) =>
+        paths.filter((path) => path.startsWith(prefix)).length
+    const api = countStartingWith('api-')
+    const libraries = countStartingWith('library-')
+    return { plugin: paths.length - api - libraries, api, libraries }
+}
+
+const getFolders = (sections) => {
+    const counts = getPageCounts(sections)
+    return [
+        {
+            label: i18n.t('The pages'),
+            note: 'src/examples',
+            children: [
+                {
+                    label: 'plugin/',
+                    note: i18n.t('Embed the Maps plugin, {{count}} pages', {
+                        count: counts.plugin,
+                    }),
+                    path: 'src/examples/plugin',
+                },
+                {
+                    label: 'api/',
+                    note: i18n.t('The DHIS2 API, {{count}} pages', {
+                        count: counts.api,
+                    }),
+                    path: 'src/examples/api',
+                },
+                {
+                    label: 'libraries/',
+                    note: i18n.t('Map libraries, {{count}} pages', {
+                        count: counts.libraries,
+                    }),
+                    path: 'src/examples/libraries',
+                },
+                {
+                    label: 'Overview.jsx',
+                    note: i18n.t('These mind maps'),
+                    path: 'src/examples/Overview.jsx',
+                },
+            ],
+        },
+        {
+            label: i18n.t('Shared code'),
+            note: 'src',
+            children: [
+                {
+                    label: 'components/',
+                    note: i18n.t('The plugin, request cards, a MapLibre map'),
+                    path: 'src/components',
+                },
+                {
+                    label: 'lib/',
+                    note: i18n.t('Logic without UI, with its Jest tests'),
+                    path: 'src/lib',
+                },
+                {
+                    label: 'lib/fixtures/',
+                    note: i18n.t('Saved map configs the tests check'),
+                    path: 'src/lib/fixtures',
+                },
+                {
+                    label: 'queries.js',
+                    note: i18n.t('The requests pages share'),
+                    path: 'src/queries.js',
+                },
+                {
+                    label: 'demoDefaults.js',
+                    note: i18n.t('Ids from the Sierra Leone demo database'),
+                    path: 'src/demoDefaults.js',
+                },
+                {
+                    label: 'App.jsx',
+                    note: i18n.t('The menu and its pages'),
+                    path: 'src/App.jsx',
+                },
+            ],
+        },
+        {
+            label: i18n.t('Tests and setup'),
+            note: i18n.t('Outside src'),
+            children: [
+                {
+                    label: 'e2e/',
+                    note: i18n.t('Playwright opens every page on an instance'),
+                    path: 'e2e',
+                },
+                {
+                    label: 'docs/screenshots/',
+                    note: i18n.t('Saved by that browser test'),
+                    path: 'docs/screenshots',
+                },
+                {
+                    label: 'public/',
+                    note: i18n.t('Files the app serves, such as catchments'),
+                    path: 'public',
+                },
+                {
+                    label: 'd2.config.js',
+                    note: i18n.t('App Platform settings'),
+                    path: 'd2.config.js',
+                },
+            ],
+        },
+    ]
+}
+
+// GitHub shows a folder under tree/ and a file under blob/
+const getFolderHref = (path) =>
+    `${README_URL}/${path.includes('.') ? 'blob' : 'tree'}/main/${path}`
+
+// The repository mind map
+export const getFolderTree = (sections) => ({
+    label: 'dhis2-maps-plugin-demo',
+    children: getFolders(sections).map(({ label, note, children }) => ({
+        label,
+        note,
+        children: children.map((folder) => ({
+            label: folder.label,
+            note: folder.note,
+            href: getFolderHref(folder.path),
+        })),
+    })),
+})
+
 // The concept mind map
 export const getConceptTree = () => ({
     label: i18n.t('DHIS2 data on a map'),
@@ -261,12 +402,21 @@ export const Overview = ({ sections, view }) => (
         ]}
         file="Overview.jsx"
     >
+        <NoticeBox
+            title={i18n.t('Training material, coded with AI')}
+            className={classes.note}
+        >
+            {i18n.t(
+                'This app was coded with AI and is built only as training material. It is not a supported DHIS2 product: check the code before reusing it.'
+            )}
+        </NoticeBox>
         <div className={classes.controls}>
             <SegmentedControl
                 ariaLabel={i18n.t('Overview')}
                 options={[
                     { label: i18n.t('By page'), value: OVERVIEW_PATH },
                     { label: i18n.t('By concept'), value: CONCEPTS_PATH },
+                    { label: i18n.t('By folder'), value: FOLDERS_PATH },
                 ]}
                 selected={view}
                 onChange={({ value }) => {
@@ -274,10 +424,14 @@ export const Overview = ({ sections, view }) => (
                 }}
             />
         </div>
-        {view === CONCEPTS_PATH ? (
-            <MindMap tree={getConceptTree()} twoSided />
-        ) : (
+        {view === OVERVIEW_PATH && (
             <MindMap tree={getOverviewTree(sections)} />
+        )}
+        {view === CONCEPTS_PATH && (
+            <MindMap tree={getConceptTree()} twoSided />
+        )}
+        {view === FOLDERS_PATH && (
+            <MindMap tree={getFolderTree(sections)} twoSided />
         )}
     </ExamplePage>
 )
@@ -293,5 +447,6 @@ Overview.propTypes = {
             ).isRequired,
         })
     ).isRequired,
-    view: PropTypes.oneOf([OVERVIEW_PATH, CONCEPTS_PATH]).isRequired,
+    view: PropTypes.oneOf([OVERVIEW_PATH, CONCEPTS_PATH, FOLDERS_PATH])
+        .isRequired,
 }

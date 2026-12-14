@@ -4,8 +4,50 @@ import { NoticeBox, SingleSelectField, SingleSelectOption } from '@dhis2/ui'
 import React, { useMemo, useState } from 'react'
 import { ApiRequestCard } from '../../components/ApiRequestCard.jsx'
 import { ExamplePage } from '../../components/ExamplePage.jsx'
+import { GeoJsonPreview } from '../../components/GeoJsonPreview.jsx'
+import { MapSteps } from '../../components/MapSteps.jsx'
 import { ORG_UNIT_LEVELS_QUERY } from '../../queries.js'
 import classes from '../examples.module.css'
+
+const DOCS_URL =
+    'https://docs.dhis2.org/en/develop/using-the-api/dhis-core-version-master/metadata.html#webapi_organisation_units'
+
+const previewBoundaries = (boundaries) => <GeoJsonPreview data={boundaries} />
+
+const getBoundaryRequests = () => [
+    {
+        request: 'organisationUnits.geojson?level=2',
+        orgUnits: i18n.t(
+            'Every org unit at the level, from the root, or under the org units named with parent. The user’s org units don’t limit it.'
+        ),
+        returns: i18n.t(
+            'GeoJSON, with name, code, level, parent and groups. Ready for a map library.'
+        ),
+        use: i18n.t('Fixed boundaries, such as the whole country.'),
+    },
+    {
+        request: 'organisationUnits?filter=level:eq:2&fields=id,name,geometry',
+        orgUnits: i18n.t(
+            'Any metadata filter, such as level, parent, path or group.'
+        ),
+        returns: i18n.t(
+            'The fields asked for, with the geometry as GeoJSON in each org unit.'
+        ),
+        use: i18n.t('The app also needs other org unit fields.'),
+    },
+    {
+        request: 'geoFeatures?ou=ou:USER_ORGUNIT;LEVEL-2',
+        orgUnits: i18n.t(
+            'The org unit syntax of analytics: the user’s org units, levels, groups.'
+        ),
+        returns: i18n.t(
+            'Short keys and coordinates as text, to convert to GeoJSON.'
+        ),
+        use: i18n.t(
+            'Boundaries for analytics values, as the Maps app loads them: both requests select the same org units.'
+        ),
+    },
+]
 
 const LEVELS_QUERY = {
     levels: {
@@ -58,6 +100,7 @@ export const LevelsAndBoundaries = () => {
                 ),
             ]}
             file="api/01-LevelsAndBoundaries.jsx"
+            docsUrl={DOCS_URL}
         >
             <NoticeBox
                 title={i18n.t('When to use the API directly')}
@@ -67,6 +110,41 @@ export const LevelsAndBoundaries = () => {
                     'Start with the Maps plugin: it draws DHIS2 maps with their legends, popups and basemaps. When it doesn’t give your app enough flexibility, draw your own map from these requests, with the libraries of the Map libraries section.'
                 )}
             </NoticeBox>
+            <MapSteps current="api-boundaries" />
+            <section className={classes.section}>
+                <h2 className={classes.sectionTitle}>
+                    {i18n.t('Three requests for boundaries')}
+                </h2>
+                <table className={classes.requestTable}>
+                    <thead>
+                        <tr>
+                            <th>{i18n.t('Request')}</th>
+                            <th>{i18n.t('Which org units')}</th>
+                            <th>{i18n.t('Returns')}</th>
+                            <th>{i18n.t('Use it for')}</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {getBoundaryRequests().map(
+                            ({ request, orgUnits, returns, use }) => (
+                                <tr key={request}>
+                                    <td>
+                                        <code>{request}</code>
+                                    </td>
+                                    <td>{orgUnits}</td>
+                                    <td>{returns}</td>
+                                    <td>{use}</td>
+                                </tr>
+                            )
+                        )}
+                    </tbody>
+                </table>
+                <p className={classes.hint}>
+                    {i18n.t(
+                        'This page runs the first two. Org units as Maps loads them runs the third, which Values per org unit and the MapLibre GL JS page use.'
+                    )}
+                </p>
+            </section>
             <ApiRequestCard
                 title={i18n.t('Org unit levels')}
                 description={i18n.t(
@@ -77,6 +155,9 @@ export const LevelsAndBoundaries = () => {
             <div className={classes.controls}>
                 <SingleSelectField
                     label={i18n.t('Org unit level')}
+                    helpText={i18n.t(
+                        'The two requests below return every org unit at this level, such as all districts.'
+                    )}
                     selected={data ? level : ''}
                     onChange={({ selected }) => setLevel(selected)}
                     className={classes.select}
@@ -93,9 +174,10 @@ export const LevelsAndBoundaries = () => {
             <ApiRequestCard
                 title={i18n.t('Boundaries as GeoJSON')}
                 description={i18n.t(
-                    'A GeoJSON FeatureCollection of the org units at the level, with their name, code, level, parent and groups. Hand it to a map library as it is.'
+                    'A GeoJSON FeatureCollection of the org units at the level, with their name, code, level, parent and groups. Hand it to a map library as it is, as the map below does.'
                 )}
                 queries={geoJsonQuery}
+                preview={previewBoundaries}
             />
             <ApiRequestCard
                 title={i18n.t('Boundaries as metadata')}

@@ -1,4 +1,6 @@
 import {
+    analyticsRowsToGeoJson,
+    clusterRowsToGeoJson,
     colorFeatures,
     geoFeaturesToGeoJson,
     getBounds,
@@ -6,6 +8,7 @@ import {
     getLegendColor,
     joinAnalyticsValues,
     NO_DATA_COLOR,
+    trackerItemsToGeoJson,
 } from './geoJson.js'
 
 const polygon = [
@@ -72,6 +75,83 @@ describe('geoFeaturesToGeoJson', () => {
         expect(
             geoFeaturesToGeoJson([{ id: 'a', na: 'A', le: 2, ty: 2 }]).features
         ).toEqual([])
+    })
+})
+
+describe('analyticsRowsToGeoJson', () => {
+    const toRow = (psi, geometry) => ({ psi, ouname: 'Bo', geometry })
+
+    it('parses the geometry of points and polygons, keyed by their id', () => {
+        const point = { type: 'Point', coordinates: [-11.7, 8.4] }
+        const area = { type: 'Polygon', coordinates: polygon }
+        const rows = [
+            toRow('a', JSON.stringify(point)),
+            toRow('b', JSON.stringify(area)),
+        ]
+        const result = analyticsRowsToGeoJson(rows, 'psi')
+        expect(result.features).toEqual([
+            {
+                type: 'Feature',
+                id: 'a',
+                properties: { id: 'a', orgUnitName: 'Bo' },
+                geometry: point,
+            },
+            {
+                type: 'Feature',
+                id: 'b',
+                properties: { id: 'b', orgUnitName: 'Bo' },
+                geometry: area,
+            },
+        ])
+    })
+
+    it('leaves out rows without a location or at [0, 0]', () => {
+        const atZero = { type: 'Point', coordinates: [0.0, 0.0] }
+        expect(
+            analyticsRowsToGeoJson(
+                [toRow('a', ''), toRow('b', JSON.stringify(atZero))],
+                'psi'
+            ).features
+        ).toEqual([])
+    })
+})
+
+describe('clusterRowsToGeoJson', () => {
+    it('places each cluster at its center with its count as a number', () => {
+        const center = { type: 'Point', coordinates: [-12.99, 8.92] }
+        expect(
+            clusterRowsToGeoJson([
+                { count: '57', center: JSON.stringify(center), extent: '' },
+            ]).features
+        ).toEqual([
+            {
+                type: 'Feature',
+                properties: { count: 57 },
+                geometry: center,
+            },
+        ])
+    })
+})
+
+describe('trackerItemsToGeoJson', () => {
+    it('keeps the items that have a geometry, keyed by their id', () => {
+        const area = { type: 'Polygon', coordinates: polygon }
+        expect(
+            trackerItemsToGeoJson(
+                [
+                    { trackedEntity: 'a', geometry: area },
+                    { trackedEntity: 'b' },
+                ],
+                'trackedEntity'
+            ).features
+        ).toEqual([
+            {
+                type: 'Feature',
+                id: 'a',
+                properties: { id: 'a' },
+                geometry: area,
+            },
+        ])
     })
 })
 

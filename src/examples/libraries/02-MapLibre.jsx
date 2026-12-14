@@ -5,8 +5,9 @@ import maplibregl from 'maplibre-gl'
 import React, { useCallback, useMemo, useState } from 'react'
 import { ExamplePage } from '../../components/ExamplePage.jsx'
 import { LoadStatus } from '../../components/LoadStatus.jsx'
-import { MapLegend } from '../../components/MapLegend.jsx'
+import { getLegendItems, MapLegend } from '../../components/MapLegend.jsx'
 import { MapLibreMap } from '../../components/MapLibreMap.jsx'
+import { MapSteps } from '../../components/MapSteps.jsx'
 import {
     DEFAULT_FACILITY_GROUP_ID,
     DEFAULT_INDICATOR_ID,
@@ -58,36 +59,27 @@ const CLICKABLE_LAYERS = ['org-units-fill']
 
 // Boundaries with their value and color, the legend, and the facilities
 const getMapData = ({ boundaries, values, indicator, facilities }) => {
-    const orgUnits = joinAnalyticsValues(boundaries, values)
+    const orgUnits = joinAnalyticsValues(
+        geoFeaturesToGeoJson(boundaries),
+        values
+    )
     const legends =
         indicator.legendSets[0]?.legends ??
         getEqualIntervalLegends(
             orgUnits.features.map((feature) => feature.properties.value)
         )
-    const sortedLegends = [...legends].sort(
-        (a, b) => a.startValue - b.startValue
-    )
     return {
         sources: {
             orgUnits: colorFeatures(orgUnits, legends),
             facilities: geoFeaturesToGeoJson(facilities),
         },
         legendItems: [
-            ...sortedLegends.map(({ startValue, endValue, color }) => ({
-                color,
-                label: i18n.t('{{start}} to {{end}}', {
-                    start: formatNumber(startValue),
-                    end: formatNumber(endValue),
-                }),
-            })),
+            ...getLegendItems(legends),
             { color: NO_DATA_COLOR, label: i18n.t('No data') },
         ],
-        bounds: getBounds(boundaries),
+        bounds: getBounds(orgUnits),
     }
 }
-
-const formatNumber = (value) =>
-    Number.isInteger(value) ? String(value) : value.toFixed(1)
 
 export const MapLibre = () => {
     const { data: pickerData } = useDataQuery(MAP_BUILDER_QUERY)
@@ -143,8 +135,9 @@ export const MapLibre = () => {
                     'MapLibre GL JS draws them with WebGL on the Maps app basemap. Click an org unit to see its value.'
                 ),
             ]}
-            file="libraries/01-MapLibre.jsx"
+            file="libraries/02-MapLibre.jsx"
         >
+            <MapSteps current="library-maplibre" />
             <NoticeBox
                 title={i18n.t('When to draw your own map')}
                 className={classes.note}

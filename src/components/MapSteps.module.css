@@ -1,0 +1,27 @@
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+  max-width: 900px;
+  margin: 0 0 16px;
+  padding: 8px 12px;
+  border-left: 3px solid #2c6693;
+  background: #f3f5f7;
+}
+
+.title {
+  color: #4a5768;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  margin: 0;
+  padding-left: 20px;
+}
+
+.step {
+  padding-left: 4px;
+}

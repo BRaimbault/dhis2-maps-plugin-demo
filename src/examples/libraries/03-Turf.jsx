@@ -115,7 +115,12 @@ export const Turf = () => {
     const boundariesResult = useQueryData(BOUNDARIES_QUERY, BOUNDARY_VARIABLES)
     const facilityVariables = useMemo(() => ({ groupId }), [groupId])
     const facilitiesResult = useQueryData(FACILITIES_QUERY, facilityVariables)
-    const boundaries = boundariesResult.data?.boundaries
+    const boundaries = useMemo(
+        () =>
+            boundariesResult.data &&
+            geoFeaturesToGeoJson(boundariesResult.data.boundaries),
+        [boundariesResult.data]
+    )
 
     // A new group clears the previous result
     useEffect(() => setNearest(), [groupId])
@@ -190,7 +195,7 @@ export const Turf = () => {
                     'Turf measures straight-line distances, not along roads, on a 3 km grid for the bands and exactly on each click.'
                 ),
             ]}
-            file="libraries/02-Turf.jsx"
+            file="libraries/03-Turf.jsx"
         >
             <div className={classes.controls}>
                 <SingleSelectField
