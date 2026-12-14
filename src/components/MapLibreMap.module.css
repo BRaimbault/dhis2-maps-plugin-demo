@@ -1,0 +1,19 @@
+/* An outline takes no space, as around the plugin's iframe */
+.map {
+  outline: 1px solid #d5dde5;
+}
+
+/* Instead of MapLibre's grab cursor where a click does something; dragging
+   still shows the grabbing hand */
+.clickMap :global(.maplibregl-canvas-container.maplibregl-interactive) {
+  cursor: crosshair;
+}
+
+.overClickableFeature :global(.maplibregl-canvas-container.maplibregl-interactive) {
+  cursor: pointer;
+}
+
+.clickMap :global(.maplibregl-canvas-container.maplibregl-interactive:active),
+.overClickableFeature :global(.maplibregl-canvas-container.maplibregl-interactive:active) {
+  cursor: grabbing;
+}

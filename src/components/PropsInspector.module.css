@@ -1,0 +1,20 @@
+.details {
+  margin-top: 12px;
+  max-width: 900px;
+}
+
+.summary {
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.json {
+  max-height: 480px;
+  overflow: auto;
+  margin: 8px 0 0;
+  padding: 12px;
+  background: #f8f9fa;
+  border: 1px solid #d5dde5;
+  font-size: 12px;
+  line-height: 1.4;
+}

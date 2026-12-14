@@ -1,0 +1,34 @@
+{
+    "id": "mPCJKMSOcVH",
+    "name": "DHIS2-20774 - WP G2 Total",
+    "basemaps": [
+        {
+            "opacity": 1.0,
+            "hidden": false
+        }
+    ],
+    "mapViews": [
+        {
+            "id": "QnTfgfZ3iTd",
+            "name": "Population WorldPop Global2",
+            "layer": "earthEngine",
+            "opacity": 0.9,
+            "areaRadius": 5000,
+            "config": "{\"id\":\"projects/sat-io/open-datasets/WORLDPOP/pop\",\"style\":{\"min\":0,\"max\":25,\"palette\":[\"#fee5d9\",\"#fcbba1\",\"#fc9272\",\"#fb6a4a\",\"#de2d26\",\"#a50f15\"]},\"band\":\"population\",\"aggregationType\":[\"sum\",\"mean\"],\"period\":{\"id\":\"2026\",\"startDate\":\"2026-01-01T00:00:00.000Z\",\"endDate\":\"2026-12-31T00:00:00.000Z\",\"year\":2026,\"name\":\"2026\"}}",
+            "columns": [],
+            "rows": [
+                {
+                    "dimensionType": "ORGANISATION_UNIT",
+                    "items": [
+                        {
+                            "id": "LEVEL-2",
+                            "name": "LEVEL-2"
+                        }
+                    ],
+                    "dimension": "ou"
+                }
+            ],
+            "filters": []
+        }
+    ]
+}

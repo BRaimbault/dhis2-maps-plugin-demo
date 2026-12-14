@@ -1,0 +1,38 @@
+{
+    "id": "vk5afupHOqr",
+    "name": "#3637 - DHIS2-20287 - multi layers",
+    "mapViews": [
+        {
+            "id": "kGx6OT0Yhh2",
+            "name": "GeoJSON Test",
+            "layer": "geoJsonUrl",
+            "opacity": 0.61,
+            "config": "{\"id\":\"hSoaLqV8UUf\",\"type\":\"geoJson\",\"url\":\"https://raw.githubusercontent.com/martynafford/natural-earth-geojson/master/110m/cultural/ne_110m_admin_0_countries.json\",\"name\":\"GeoJSON Test\",\"tms\":false,\"format\":\"image/png\",\"featureStyle\":{\"color\":\"transparent\",\"strokeColor\":\"#333333\",\"weight\":1,\"pointSize\":5}}",
+            "columns": [],
+            "rows": [
+                {
+                    "dimensionType": "ORGANISATION_UNIT",
+                    "items": [],
+                    "dimension": "ou"
+                }
+            ],
+            "filters": []
+        },
+        {
+            "id": "p0ZFzWbpwjr",
+            "name": "Malaria Pf",
+            "layer": "external",
+            "opacity": 0.22,
+            "config": "{\"id\":\"BUBcjg9tbpa\",\"type\":\"wmsLayer\",\"url\":\"https://data.malariaatlas.org/geoserver/Malaria/wms\",\"name\":\"Malaria Pf\",\"layers\":\"Malaria%3A202508_Global_Pf_Parasite_Rate\",\"tms\":false,\"format\":\"image/png\"}",
+            "columns": [],
+            "rows": [
+                {
+                    "dimensionType": "ORGANISATION_UNIT",
+                    "items": [],
+                    "dimension": "ou"
+                }
+            ],
+            "filters": []
+        }
+    ]
+}

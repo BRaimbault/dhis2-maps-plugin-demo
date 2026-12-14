@@ -1,0 +1,1588 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: i18next-conv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1)\n"
+"POT-Creation-Date: 2026-12-14T12:58:46.506Z\n"
+"PO-Revision-Date: 2026-12-14T12:58:46.507Z\n"
+
+msgid "Maps plugin"
+msgstr "Maps plugin"
+
+msgid "DHIS2 API"
+msgstr "DHIS2 API"
+
+msgid "Map libraries"
+msgstr "Map libraries"
+
+msgid "MapLibre GL JS"
+msgstr "MapLibre GL JS"
+
+msgid "Turf"
+msgstr "Turf"
+
+msgid "Choosing a library"
+msgstr "Choosing a library"
+
+msgid "Levels and boundaries"
+msgstr "Levels and boundaries"
+
+msgid "Org units as Maps loads them"
+msgstr "Org units as Maps loads them"
+
+msgid "Values per org unit"
+msgstr "Values per org unit"
+
+msgid "Legend colors"
+msgstr "Legend colors"
+
+msgid "Events with coordinates"
+msgstr "Events with coordinates"
+
+msgid "From outside an app"
+msgstr "From outside an app"
+
+msgid "Map by id"
+msgstr "Map by id"
+
+msgid "Dashboard item"
+msgstr "Dashboard item"
+
+msgid "Dashboard filters"
+msgstr "Dashboard filters"
+
+msgid "Size and fullscreen"
+msgstr "Size and fullscreen"
+
+msgid "Map controls"
+msgstr "Map controls"
+
+msgid "Build a map in code"
+msgstr "Build a map in code"
+
+msgid "Chart as map"
+msgstr "Chart as map"
+
+msgid "Small multiples"
+msgstr "Small multiples"
+
+msgid "Layer and basemap toggles"
+msgstr "Layer and basemap toggles"
+
+msgid "Earth Engine population"
+msgstr "Earth Engine population"
+
+msgid "Buffer rings"
+msgstr "Buffer rings"
+
+msgid "External layers"
+msgstr "External layers"
+
+msgid "Maps plugin demo"
+msgstr "Maps plugin demo"
+
+msgid "Overview"
+msgstr "Overview"
+
+msgid "Run"
+msgstr "Run"
+
+msgid "The server refused the request"
+msgstr "The server refused the request"
+
+msgid "Response"
+msgstr "Response"
+
+msgid "Total {{count}}. The first one"
+msgid_plural "Total {{count}}. The first one"
+msgstr[0] "Total {{count}}. The first one"
+msgstr[1] "Total {{count}}. The first one"
+
+msgid "Code"
+msgstr "Code"
+
+msgid "The Maps plugin reported an error"
+msgstr "The Maps plugin reported an error"
+
+msgid "Check that the Maps app is installed and that you can open this map in it."
+msgstr "Check that the Maps app is installed and that you can open this map in it."
+
+msgid "Plugin source"
+msgstr "Plugin source"
+
+msgid "{{number}} more fields"
+msgstr "{{number}} more fields"
+
+msgid "Props sent to <Plugin>"
+msgstr "Props sent to <Plugin>"
+
+msgid "Saved map"
+msgstr "Saved map"
+
+msgid "Choose a map"
+msgstr "Choose a map"
+
+msgid "No maps found"
+msgstr "No maps found"
+
+msgid "Embed the Maps plugin"
+msgstr "Embed the Maps plugin"
+
+msgid "The Maps app’s layers, legends and popups"
+msgstr "The Maps app’s layers, legends and popups"
+
+msgid "Show a saved map"
+msgstr "Show a saved map"
+
+msgid "Control it from your app"
+msgstr "Control it from your app"
+
+msgid "Maps that were never saved"
+msgstr "Maps that were never saved"
+
+msgid "More layers"
+msgstr "More layers"
+
+msgid "Draw your own map"
+msgstr "Draw your own map"
+
+msgid "Your own clicks, drawing and analysis"
+msgstr "Your own clicks, drawing and analysis"
+
+msgid "Get the data from the DHIS2 API"
+msgstr "Get the data from the DHIS2 API"
+
+msgid "Draw and analyse with map libraries"
+msgstr "Draw and analyse with map libraries"
+
+msgid "Maps in a DHIS2 app"
+msgstr "Maps in a DHIS2 app"
+
+msgid "When the Maps app’s maps are enough"
+msgstr "When the Maps app’s maps are enough"
+
+msgid "Send its id, the plugin loads the rest"
+msgstr "Send its id, the plugin loads the rest"
+
+msgid "Filter it like a dashboard"
+msgstr "Filter it like a dashboard"
+
+msgid "Period and org unit, in the same iframe"
+msgstr "Period and org unit, in the same iframe"
+
+msgid "Layers built in code, in the saved shape"
+msgstr "Layers built in code, in the saved shape"
+
+msgid "Your own layers"
+msgstr "Your own layers"
+
+msgid "GeoJSON, tile and WMS layers, from servers that allow CORS"
+msgstr "GeoJSON, tile and WMS layers, from servers that allow CORS"
+
+msgid "No clicks, drawing or export"
+msgstr "No clicks, drawing or export"
+
+msgid "The plugin tells the app nothing about clicks, and has no export"
+msgstr "The plugin tells the app nothing about clicks, and has no export"
+
+msgid "An experimental API"
+msgstr "An experimental API"
+
+msgid "Its props can change, check them against each Maps app version"
+msgstr "Its props can change, check them against each Maps app version"
+
+msgid "Rasters and cloud GIS"
+msgstr "Rasters and cloud GIS"
+
+msgid "A field that moves fast"
+msgstr "A field that moves fast"
+
+msgid "Earth Engine in the plugin"
+msgstr "Earth Engine in the plugin"
+
+msgid "Google sums population per org unit"
+msgstr "Google sums population per org unit"
+
+msgid "Earth Engine from your app"
+msgstr "Earth Engine from your app"
+
+msgid "With the instance’s Google token, as the Climate app does"
+msgstr "With the instance’s Google token, as the Climate app does"
+
+msgid "Open Geo Service, in progress"
+msgstr "Open Geo Service, in progress"
+
+msgid "An open-source platform that produces tailored climate services"
+msgstr "An open-source platform that produces tailored climate services"
+
+msgid "Cloud optimised files"
+msgstr "Cloud optimised files"
+
+msgid "PMTiles and Cloud Optimized GeoTIFF, read in parts from web storage"
+msgstr "PMTiles and Cloud Optimized GeoTIFF, read in parts from web storage"
+
+msgid "Data from the DHIS2 API"
+msgstr "Data from the DHIS2 API"
+
+msgid "Boundaries, values, legends and events"
+msgstr "Boundaries, values, legends and events"
+
+msgid "MapLibre GL JS to draw"
+msgstr "MapLibre GL JS to draw"
+
+msgid "What the Maps app uses, open source, no account needed"
+msgstr "What the Maps app uses, open source, no account needed"
+
+msgid "Turf to measure"
+msgstr "Turf to measure"
+
+msgid "Distances, buffers and areas"
+msgstr "Distances, buffers and areas"
+
+msgid "Terra Draw to draw shapes"
+msgstr "Terra Draw to draw shapes"
+
+msgid "Works with the main map libraries"
+msgstr "Works with the main map libraries"
+
+msgid "Other map libraries"
+msgstr "Other map libraries"
+
+msgid "Leaflet is simpler, Mapbox and Google need an account and bill by use"
+msgstr "Leaflet is simpler, Mapbox and Google need an account and bill by use"
+
+msgid "Performance"
+msgstr "Performance"
+
+msgid "Large maps that stay smooth"
+msgstr "Large maps that stay smooth"
+
+msgid "Draw with WebGL"
+msgstr "Draw with WebGL"
+
+msgid "The graphics card draws, so thousands of shapes stay smooth"
+msgstr "The graphics card draws, so thousands of shapes stay smooth"
+
+msgid "Compute off the main thread"
+msgstr "Compute off the main thread"
+
+msgid "Run heavy analysis in a Web Worker, or cache its results"
+msgstr "Run heavy analysis in a Web Worker, or cache its results"
+
+msgid "DHIS2 data on a map"
+msgstr "DHIS2 data on a map"
+
+msgid ""
+"Two ways to show DHIS2 data on a map in your own app, and the pages that "
+"show each one."
+msgstr ""
+"Two ways to show DHIS2 data on a map in your own app, and the pages that "
+"show each one."
+
+msgid ""
+"Embed the Maps plugin when the Maps app’s layers, legends and popups are "
+"enough. Start here."
+msgstr ""
+"Embed the Maps plugin when the Maps app’s layers, legends and popups are "
+"enough. Start here."
+
+msgid ""
+"Draw your own map when the app needs its own clicks, drawing or analysis, "
+"from the DHIS2 API with a map library."
+msgstr ""
+"Draw your own map when the app needs its own clicks, drawing or analysis, "
+"from the DHIS2 API with a map library."
+
+msgid "By page"
+msgstr "By page"
+
+msgid "By concept"
+msgstr "By concept"
+
+msgid ""
+"The levels of the org unit tree, and the boundaries of the org units at one "
+"level."
+msgstr ""
+"The levels of the org unit tree, and the boundaries of the org units at one "
+"level."
+
+msgid ""
+"The app asks for GeoJSON, which any map library reads as is, or for "
+"metadata with its geometry."
+msgstr ""
+"The app asks for GeoJSON, which any map library reads as is, or for "
+"metadata with its geometry."
+
+msgid ""
+"The server returns each geometry as GeoJSON, such as a Point for a facility "
+"and a Polygon for an area."
+msgstr ""
+"The server returns each geometry as GeoJSON, such as a Point for a facility "
+"and a Polygon for an area."
+
+msgid "When to use the API directly"
+msgstr "When to use the API directly"
+
+msgid "Org unit levels"
+msgstr "Org unit levels"
+
+msgid ""
+"The level numbers and their names, such as 2 District. Requests for "
+"boundaries take a level number."
+msgstr ""
+"The level numbers and their names, such as 2 District. Requests for "
+"boundaries take a level number."
+
+msgid "Org unit level"
+msgstr "Org unit level"
+
+msgid "Boundaries as GeoJSON"
+msgstr "Boundaries as GeoJSON"
+
+msgid ""
+"A GeoJSON FeatureCollection of the org units at the level, with their name, "
+"code, level, parent and groups. Hand it to a map library as it is."
+msgstr ""
+"A GeoJSON FeatureCollection of the org units at the level, with their name, "
+"code, level, parent and groups. Hand it to a map library as it is."
+
+msgid "Boundaries as metadata"
+msgstr "Boundaries as metadata"
+
+msgid ""
+"The same org units as metadata, with the fields you ask for and their "
+"geometry. Use it when the app also needs other org unit fields."
+msgstr ""
+"The same org units as metadata, with the fields you ask for and their "
+"geometry. Use it when the app also needs other org unit fields."
+
+msgid ""
+"The org units of an area at a level, or in a group, with the short fields "
+"the Maps app draws."
+msgstr ""
+"The org units of an area at a level, or in a group, with the short fields "
+"the Maps app draws."
+
+msgid ""
+"The app selects them with the org unit syntax of analytics, such as an area "
+"and LEVEL-3."
+msgstr ""
+"The app selects them with the org unit syntax of analytics, such as an area "
+"and LEVEL-3."
+
+msgid ""
+"The server returns na (name), le (level), ty (1 point, 2 polygon) and co, "
+"the coordinates as text."
+msgstr ""
+"The server returns na (name), le (level), ty (1 point, 2 polygon) and co, "
+"the coordinates as text."
+
+msgid "Area"
+msgstr "Area"
+
+msgid "Org unit group"
+msgstr "Org unit group"
+
+msgid "Org units at a level"
+msgstr "Org units at a level"
+
+msgid ""
+"The org units of the area at the chosen level, as the Maps app loads them "
+"for boundary and thematic layers."
+msgstr ""
+"The org units of the area at the chosen level, as the Maps app loads them "
+"for boundary and thematic layers."
+
+msgid "Facilities in a group"
+msgstr "Facilities in a group"
+
+msgid ""
+"The org units of the area in the chosen group, as for a facility layer. "
+"With includeGroupSets, each one also lists its group in every group set, "
+"for styling."
+msgstr ""
+"The org units of the area in the chosen group, as for a facility layer. "
+"With includeGroupSets, each one also lists its group in every group set, "
+"for styling."
+
+msgid "Converted to GeoJSON"
+msgstr "Converted to GeoJSON"
+
+msgid ""
+"The value of an indicator for a period in each org unit at a level, and on "
+"its boundary."
+msgstr ""
+"The value of an indicator for a period in each org unit at a level, and on "
+"its boundary."
+
+msgid ""
+"The app asks analytics for one value per org unit, then joins the values to "
+"the boundaries by id."
+msgstr ""
+"The app asks analytics for one value per org unit, then joins the values to "
+"the boundaries by id."
+
+msgid "The server returns values as text, and no row for an org unit without data."
+msgstr "The server returns values as text, and no row for an org unit without data."
+
+msgid "Indicator"
+msgstr "Indicator"
+
+msgid "No indicators found"
+msgstr "No indicators found"
+
+msgid "Period"
+msgstr "Period"
+
+msgid "Values from analytics"
+msgstr "Values from analytics"
+
+msgid "Values joined to the boundaries"
+msgstr "Values joined to the boundaries"
+
+msgid ""
+"Both requests, with each value added to the feature of its org unit as "
+"properties.value (joinAnalyticsValues). A map library colors the features "
+"from it."
+msgstr ""
+"Both requests, with each value added to the feature of its org unit as "
+"properties.value (joinAnalyticsValues). A map library colors the features "
+"from it."
+
+msgid ""
+"The legend classes and colors an administrator set for an indicator, and "
+"all legend sets."
+msgstr ""
+"The legend classes and colors an administrator set for an indicator, and "
+"all legend sets."
+
+msgid ""
+"The app reads the legend set of the data item, and colors each value by the "
+"class it falls in."
+msgstr ""
+"The app reads the legend set of the data item, and colors each value by the "
+"class it falls in."
+
+msgid ""
+"The Maps app uses the same legend set by default, and equal intervals when "
+"there is none."
+msgstr ""
+"The Maps app uses the same legend set by default, and equal intervals when "
+"there is none."
+
+msgid "Legend set of an indicator"
+msgstr "Legend set of an indicator"
+
+msgid ""
+"The indicator with its legend sets, each with classes from a start value to "
+"an end value and a color. An indicator without one returns an empty list."
+msgstr ""
+"The indicator with its legend sets, each with classes from a start value to "
+"an end value and a color. An indicator without one returns an empty list."
+
+msgid "All legend sets"
+msgstr "All legend sets"
+
+msgid ""
+"Every legend set on the server, for an app that lets users pick one, as the "
+"Maps app does."
+msgstr ""
+"Every legend set on the server, for an app that lets users pick one, as the "
+"Maps app does."
+
+msgid "Last 5 years"
+msgstr "Last 5 years"
+
+msgid "Last year"
+msgstr "Last year"
+
+msgid "This year"
+msgstr "This year"
+
+msgid "Last 12 months"
+msgstr "Last 12 months"
+
+msgid ""
+"The events of a program stage that store a point, and their number per org "
+"unit."
+msgstr ""
+"The events of a program stage that store a point, and their number per org "
+"unit."
+
+msgid ""
+"The app asks event analytics for events with coordinates, a page at a time, "
+"or for counts."
+msgstr ""
+"The app asks event analytics for events with coordinates, a page at a time, "
+"or for counts."
+
+msgid ""
+"The server returns rows with named columns, among them geometry, longitude "
+"and latitude."
+msgstr ""
+"The server returns rows with named columns, among them geometry, longitude "
+"and latitude."
+
+msgid "Program"
+msgstr "Program"
+
+msgid ""
+"Programs with a stage whose events store a point. Requests use the first "
+"such stage."
+msgstr ""
+"Programs with a stage whose events store a point. Requests use the first "
+"such stage."
+
+msgid ""
+"The events under the user’s org units with a location, 100 per page, shown "
+"here with each row keyed by its header. Some events have [0, 0] as "
+"location, which the app should leave out."
+msgstr ""
+"The events under the user’s org units with a location, 100 per page, shown "
+"here with each row keyed by its header. Some events have [0, 0] as "
+"location, which the app should leave out."
+
+msgid "Events per org unit"
+msgstr "Events per org unit"
+
+msgid ""
+"The number of events in each org unit at level 2 (LEVEL-2), with or without "
+"a location, as rows of org unit id and count."
+msgstr ""
+"The number of events in each org unit at level 2 (LEVEL-2), with or without "
+"a location, as rows of org unit id and count."
+
+msgid "The same requests from a web page or a server that is not a DHIS2 app."
+msgstr "The same requests from a web page or a server that is not a DHIS2 app."
+
+msgid ""
+"Inside an App Platform app, useDataQuery signs in and knows the server "
+"address. Outside, the code does both."
+msgstr ""
+"Inside an App Platform app, useDataQuery signs in and knows the server "
+"address. Outside, the code does both."
+
+msgid ""
+"The server accepts a personal access token, and pages on another domain "
+"only if it allows that domain."
+msgstr ""
+"The server accepts a personal access token, and pages on another domain "
+"only if it allows that domain."
+
+msgid "Inside a DHIS2 app"
+msgstr "Inside a DHIS2 app"
+
+msgid ""
+"Every page of this app sends its requests this way. The server address, the "
+"API version and the sign-in come from the App Platform."
+msgstr ""
+"Every page of this app sends its requests this way. The server address, the "
+"API version and the sign-in come from the App Platform."
+
+msgid "Outside a DHIS2 app"
+msgstr "Outside a DHIS2 app"
+
+msgid ""
+"A user creates a personal access token in their profile, with an expiry "
+"date, the HTTP methods it allows, and optionally the IP addresses or "
+"websites it may be used from."
+msgstr ""
+"A user creates a personal access token in their profile, with an expiry "
+"date, the HTTP methods it allows, and optionally the IP addresses or "
+"websites it may be used from."
+
+msgid "Personal access tokens"
+msgstr "Personal access tokens"
+
+msgid ""
+"Requests send it in the Authorization header. The token acts as its user, "
+"with the same org units and authorities."
+msgstr ""
+"Requests send it in the Authorization header. The token acts as its user, "
+"with the same org units and authorities."
+
+msgid ""
+"A page in a browser on another domain also needs that domain in the CORS "
+"allowlist, in System settings, Access."
+msgstr ""
+"A page in a browser on another domain also needs that domain in the CORS "
+"allowlist, in System settings, Access."
+
+msgid "System settings"
+msgstr "System settings"
+
+msgid "{{start}} to {{end}}"
+msgstr "{{start}} to {{end}}"
+
+msgid "No data"
+msgstr "No data"
+
+msgid ""
+"The value of an indicator in each org unit, colored by its legend, with "
+"facilities, drawn without the plugin."
+msgstr ""
+"The value of an indicator in each org unit, colored by its legend, with "
+"facilities, drawn without the plugin."
+
+msgid ""
+"The app loads boundaries, values, legend set and facilities with the "
+"requests of the DHIS2 API section."
+msgstr ""
+"The app loads boundaries, values, legend set and facilities with the "
+"requests of the DHIS2 API section."
+
+msgid ""
+"MapLibre GL JS draws them with WebGL on the Maps app basemap. Click an org "
+"unit to see its value."
+msgstr ""
+"MapLibre GL JS draws them with WebGL on the Maps app basemap. Click an org "
+"unit to see its value."
+
+msgid "When to draw your own map"
+msgstr "When to draw your own map"
+
+msgid ""
+"Start with the Maps plugin. When it doesn’t give your app enough "
+"flexibility, such as its own interactions or analysis on click, draw the "
+"map with these libraries and the requests of the DHIS2 API section."
+msgstr ""
+"Start with the Maps plugin. When it doesn’t give your app enough "
+"flexibility, such as its own interactions or analysis on click, draw the "
+"map with these libraries and the requests of the DHIS2 API section."
+
+msgid "Could not load the map data"
+msgstr "Could not load the map data"
+
+msgid "{{start}} to {{end}} km"
+msgstr "{{start}} to {{end}} km"
+
+msgid "Over {{distance}} km"
+msgstr "Over {{distance}} km"
+
+msgid ""
+"Bands of distance to the nearest facility of a group. Click the map for the "
+"exact distance from any point."
+msgstr ""
+"Bands of distance to the nearest facility of a group. Click the map for the "
+"exact distance from any point."
+
+msgid ""
+"Computing the bands for a group pauses the page. To keep the demo simple, "
+"it uses no Web Worker or cache."
+msgstr ""
+"Computing the bands for a group pauses the page. To keep the demo simple, "
+"it uses no Web Worker or cache."
+
+msgid ""
+"Turf measures straight-line distances, not along roads, on a 3 km grid for "
+"the bands and exactly on each click."
+msgstr ""
+"Turf measures straight-line distances, not along roads, on a 3 km grid for "
+"the bands and exactly on each click."
+
+msgid "Facilities"
+msgstr "Facilities"
+
+msgid "{{name}} is the nearest facility, {{distance}} km in a straight line."
+msgstr "{{name}} is the nearest facility, {{distance}} km in a straight line."
+
+msgid "Click anywhere on the map."
+msgstr "Click anywhere on the map."
+
+msgid "Could not load the facilities"
+msgstr "Could not load the facilities"
+
+msgid "Draw the map"
+msgstr "Draw the map"
+
+msgid "Open source (BSD)"
+msgstr "Open source (BSD)"
+
+msgid "Vector tiles, smooth zoom and many features, drawn with WebGL."
+msgstr "Vector tiles, smooth zoom and many features, drawn with WebGL."
+
+msgid ""
+"Used on the MapLibre GL JS and Turf pages. The Maps app draws with it too, "
+"through @dhis2/maps-gl."
+msgstr ""
+"Used on the MapLibre GL JS and Turf pages. The Maps app draws with it too, "
+"through @dhis2/maps-gl."
+
+msgid "A simple map with raster tiles, markers and popups, and many plugins."
+msgstr "A simple map with raster tiles, markers and popups, and many plugins."
+
+msgid ""
+"Easy to start with. It draws in SVG or Canvas, so thousands of detailed "
+"polygons slow zooming down."
+msgstr ""
+"Easy to start with. It draws in SVG or Canvas, so thousands of detailed "
+"polygons slow zooming down."
+
+msgid "Mapbox account and access token, billed by use"
+msgstr "Mapbox account and access token, billed by use"
+
+msgid "The same kind of map as MapLibre GL JS, with Mapbox styles, 3D and services."
+msgstr "The same kind of map as MapLibre GL JS, with Mapbox styles, 3D and services."
+
+msgid ""
+"MapLibre GL JS started as its open source fork, and covers what a DHIS2 app "
+"needs without an account."
+msgstr ""
+"MapLibre GL JS started as its open source fork, and covers what a DHIS2 app "
+"needs without an account."
+
+msgid ""
+"Full GIS features, such as other projections, WMS and WFS services, and "
+"editing."
+msgstr ""
+"Full GIS features, such as other projections, WMS and WFS services, and "
+"editing."
+
+msgid ""
+"More than a DHIS2 app usually needs, unless its data comes from a GIS "
+"server."
+msgstr ""
+"More than a DHIS2 app usually needs, unless its data comes from a GIS "
+"server."
+
+msgid "Google Maps Platform API key, billed by use"
+msgstr "Google Maps Platform API key, billed by use"
+
+msgid "Google’s basemaps, Street View, places and directions."
+msgstr "Google’s basemaps, Street View, places and directions."
+
+msgid ""
+"When users expect Google’s map, and the organisation has a Google Cloud "
+"billing account."
+msgstr ""
+"When users expect Google’s map, and the organisation has a Google Cloud "
+"billing account."
+
+msgid "Esri licence. Basemaps and services need an ArcGIS account"
+msgstr "Esri licence. Basemaps and services need an ArcGIS account"
+
+msgid "2D and 3D maps with Esri basemaps and ArcGIS services."
+msgstr "2D and 3D maps with Esri basemaps and ArcGIS services."
+
+msgid "For organisations that already use ArcGIS."
+msgstr "For organisations that already use ArcGIS."
+
+msgid "Open source (Apache)"
+msgstr "Open source (Apache)"
+
+msgid "A 3D globe with terrain and buildings."
+msgstr "A 3D globe with terrain and buildings."
+
+msgid "A 3D globe adds little to maps of org units and facilities."
+msgstr "A 3D globe adds little to maps of org units and facilities."
+
+msgid "Open source (MIT)"
+msgstr "Open source (MIT)"
+
+msgid ""
+"Hundreds of thousands of points, grids, heatmaps and arcs, over MapLibre GL "
+"JS or Google Maps."
+msgstr ""
+"Hundreds of thousands of points, grids, heatmaps and arcs, over MapLibre GL "
+"JS or Google Maps."
+
+msgid "Large event or tracker data. Org units and facilities don’t need it."
+msgstr "Large event or tracker data. Org units and facilities don’t need it."
+
+msgid "Use them in React"
+msgstr "Use them in React"
+
+msgid ""
+"Hippocratic License, which adds ethical use terms. Not an OSI open source "
+"licence"
+msgstr ""
+"Hippocratic License, which adds ethical use terms. Not an OSI open source "
+"licence"
+
+msgid "Leaflet maps as React components."
+msgstr "Leaflet maps as React components."
+
+msgid "DHIS2 apps are React apps. Check the licence with your organisation."
+msgstr "DHIS2 apps are React apps. Check the licence with your organisation."
+
+msgid "MapLibre GL JS or Mapbox GL JS maps as React components."
+msgstr "MapLibre GL JS or Mapbox GL JS maps as React components."
+
+msgid ""
+"This app wraps MapLibre GL JS in its own small component instead, "
+"MapLibreMap.jsx."
+msgstr ""
+"This app wraps MapLibre GL JS in its own small component instead, "
+"MapLibreMap.jsx."
+
+msgid "Google Maps as React components."
+msgstr "Google Maps as React components."
+
+msgid "Needs the same Google key and billing."
+msgstr "Needs the same Google key and billing."
+
+msgid "Analyse and transform"
+msgstr "Analyse and transform"
+
+msgid ""
+"Distances, buffers, areas, points in polygons and contours, in the browser. "
+"One small package per function."
+msgstr ""
+"Distances, buffers, areas, points in polygons and contours, in the browser. "
+"One small package per function."
+
+msgid ""
+"Used on the Turf page. @dhis2/maps-gl uses it for buffers, areas and "
+"measuring. Its count leaves out apps that install single functions, as this "
+"one does."
+msgstr ""
+"Used on the Turf page. @dhis2/maps-gl uses it for buffers, areas and "
+"measuring. Its count leaves out apps that install single functions, as this "
+"one does."
+
+msgid ""
+"Converting coordinates between projections, such as UTM to longitude and "
+"latitude."
+msgstr ""
+"Converting coordinates between projections, such as UTM to longitude and "
+"latitude."
+
+msgid ""
+"DHIS2 stores longitude and latitude (WGS 84). Data from survey or GIS "
+"systems may need converting."
+msgstr ""
+"DHIS2 stores longitude and latitude (WGS 84). Data from survey or GIS "
+"systems may need converting."
+
+msgid "A grid of hexagons of equal size, to count points per hexagon."
+msgstr "A grid of hexagons of equal size, to count points per hexagon."
+
+msgid "Showing events or households at a finer scale than org units."
+msgstr "Showing events or households at a finer scale than org units."
+
+msgid "Open source (ISC)"
+msgstr "Open source (ISC)"
+
+msgid "Grouping many points into clusters that split as you zoom in."
+msgstr "Grouping many points into clusters that split as you zoom in."
+
+msgid ""
+"MapLibre GL JS clusters GeoJSON sources itself. Use Supercluster with other "
+"libraries."
+msgstr ""
+"MapLibre GL JS clusters GeoJSON sources itself. Use Supercluster with other "
+"libraries."
+
+msgid "Projections and SVG paths, for static maps without tiles."
+msgstr "Projections and SVG paths, for static maps without tiles."
+
+msgid ""
+"Small maps in charts or reports. Most of its downloads come with d3, which "
+"includes it."
+msgstr ""
+"Small maps in charts or reports. Most of its downloads come with d3, which "
+"includes it."
+
+msgid "Color and classify"
+msgstr "Color and classify"
+
+msgid ""
+"Color schemes made for maps, sequential, diverging or qualitative, with "
+"colorblind safe choices."
+msgstr ""
+"Color schemes made for maps, sequential, diverging or qualitative, with "
+"colorblind safe choices."
+
+msgid ""
+"The Maps app’s color scales come from it, as do the colors of the MapLibre "
+"GL JS and Turf pages."
+msgstr ""
+"The Maps app’s color scales come from it, as do the colors of the MapLibre "
+"GL JS and Turf pages."
+
+msgid ""
+"The ColorBrewer schemes and others, such as viridis, as arrays and as "
+"functions of a value."
+msgstr ""
+"The ColorBrewer schemes and others, such as viridis, as arrays and as "
+"functions of a value."
+
+msgid ""
+"A continuous color scale. Most of its downloads come with d3, which "
+"includes it."
+msgstr ""
+"A continuous color scale. Most of its downloads come with d3, which "
+"includes it."
+
+msgid "Open source (BSD and Apache)"
+msgstr "Open source (BSD and Apache)"
+
+msgid ""
+"Converting and mixing colors, and scales between any colors, with the "
+"ColorBrewer schemes built in."
+msgstr ""
+"Converting and mixing colors, and scales between any colors, with the "
+"ColorBrewer schemes built in."
+
+msgid ""
+"A scale from a color an administrator chose, such as a lighter and darker "
+"version of it."
+msgstr ""
+"A scale from a color an administrator chose, such as a lighter and darker "
+"version of it."
+
+msgid ""
+"Class breaks such as natural breaks (ckmeans), quantiles and standard "
+"deviation."
+msgstr ""
+"Class breaks such as natural breaks (ckmeans), quantiles and standard "
+"deviation."
+
+msgid ""
+"The Maps app uses it to classify values by natural breaks and standard "
+"deviation."
+msgstr ""
+"The Maps app uses it to classify values by natural breaks and standard "
+"deviation."
+
+msgid "Draw and edit shapes"
+msgstr "Draw and edit shapes"
+
+msgid ""
+"Drawing and editing points, lines and polygons, with one API for MapLibre "
+"GL JS, Leaflet, OpenLayers, Google Maps, Mapbox and ArcGIS."
+msgstr ""
+"Drawing and editing points, lines and polygons, with one API for MapLibre "
+"GL JS, Leaflet, OpenLayers, Google Maps, Mapbox and ArcGIS."
+
+msgid "Drawing catchment areas or planning zones, which the Maps plugin can’t do."
+msgstr "Drawing catchment areas or planning zones, which the Maps plugin can’t do."
+
+msgid "Open source (MIT). A paid Pro version adds tools"
+msgstr "Open source (MIT). A paid Pro version adds tools"
+
+msgid "Drawing, editing, cutting and snapping shapes on Leaflet."
+msgstr "Drawing, editing, cutting and snapping shapes on Leaflet."
+
+msgid "Drawing catchment areas on a Leaflet map."
+msgstr "Drawing catchment areas on a Leaflet map."
+
+msgid ""
+"Drawing and editing shapes on Mapbox GL JS, and on MapLibre GL JS with "
+"small changes."
+msgstr ""
+"Drawing and editing shapes on Mapbox GL JS, and on MapLibre GL JS with "
+"small changes."
+
+msgid "The MapLibre GL JS documentation has an example that uses it."
+msgstr "The MapLibre GL JS documentation has an example that uses it."
+
+msgid "Read files and tiles"
+msgstr "Read files and tiles"
+
+msgid "Zipped shapefiles to GeoJSON, in the browser."
+msgstr "Zipped shapefiles to GeoJSON, in the browser."
+
+msgid "Boundaries or catchment areas that partners send as shapefiles."
+msgstr "Boundaries or catchment areas that partners send as shapefiles."
+
+msgid "KML and GPX files to GeoJSON."
+msgstr "KML and GPX files to GeoJSON."
+
+msgid "Google Earth files and GPS tracks."
+msgstr "Google Earth files and GPS tracks."
+
+msgid ""
+"Reading GeoTIFF rasters in the browser, and Cloud Optimized GeoTIFFs a part "
+"at a time."
+msgstr ""
+"Reading GeoTIFF rasters in the browser, and Cloud Optimized GeoTIFFs a part "
+"at a time."
+
+msgid "Small rasters only. Population for a whole country belongs on Earth Engine."
+msgstr "Small rasters only. Population for a whole country belongs on Earth Engine."
+
+msgid "Vector or raster tiles in one file on any web server, without a tile server."
+msgstr "Vector or raster tiles in one file on any web server, without a tile server."
+
+msgid "Serving your own detailed layers, such as roads or buildings."
+msgstr "Serving your own detailed layers, such as roads or buildings."
+
+msgid "Boundaries that store each shared border once, converted to GeoJSON."
+msgstr "Boundaries that store each shared border once, converted to GeoJSON."
+
+msgid "Smaller downloads of detailed boundaries, prepared ahead of time."
+msgstr "Smaller downloads of detailed boundaries, prepared ahead of time."
+
+msgid "DHIS2 and Earth Engine"
+msgstr "DHIS2 and Earth Engine"
+
+msgid "The Maps app’s own library, built on MapLibre GL JS and Turf."
+msgstr "The Maps app’s own library, built on MapLibre GL JS and Turf."
+
+msgid ""
+"On npm but not documented for other apps, and it changes with the Maps app. "
+"Use the plugin to get DHIS2 map layers."
+msgstr ""
+"On npm but not documented for other apps, and it changes with the Maps app. "
+"Use the plugin to get DHIS2 map layers."
+
+msgid "Open source (Apache). Earth Engine needs a Google Cloud project"
+msgstr "Open source (Apache). Earth Engine needs a Google Cloud project"
+
+msgid "Analysing rasters such as population or climate data on Google’s servers."
+msgstr "Analysing rasters such as population or climate data on Google’s servers."
+
+msgid ""
+"With the token from /api/tokens/google. The Earth Engine population page "
+"gets the same results through the plugin."
+msgstr ""
+"With the token from /api/tokens/google. The Earth Engine population page "
+"gets the same results through the plugin."
+
+msgid "The libraries most web maps use, by task, and how each one fits a DHIS2 app."
+msgstr "The libraries most web maps use, by task, and how each one fits a DHIS2 app."
+
+msgid ""
+"Downloads are npm downloads in the week to 13 December 2026, including "
+"installs by packages that use them."
+msgstr ""
+"Downloads are npm downloads in the week to 13 December 2026, including "
+"installs by packages that use them."
+
+msgid ""
+"This app draws with MapLibre GL JS and measures with Turf, the two "
+"libraries the Maps app builds on."
+msgstr ""
+"This app draws with MapLibre GL JS and measures with Turf, the two "
+"libraries the Maps app builds on."
+
+msgid "In short"
+msgstr "In short"
+
+msgid ""
+"First check whether the Maps plugin is enough. The Overview page shows both "
+"ways."
+msgstr ""
+"First check whether the Maps plugin is enough. The Overview page shows both "
+"ways."
+
+msgid ""
+"To draw your own map, start with MapLibre GL JS to draw and Turf to "
+"measure. They are what the Maps app builds on, are open source and need no "
+"account."
+msgstr ""
+"To draw your own map, start with MapLibre GL JS to draw and Turf to "
+"measure. They are what the Maps app builds on, are open source and need no "
+"account."
+
+msgid ""
+"Leaflet is simpler and fine for markers and simple boundaries. An app that "
+"already uses it can keep it, and move when its layers get large."
+msgstr ""
+"Leaflet is simpler and fine for markers and simple boundaries. An app that "
+"already uses it can keep it, and move when its layers get large."
+
+msgid ""
+"Choose Mapbox GL JS, Google Maps or ArcGIS when the organisation already "
+"has an account. Each one needs it, and Mapbox and Google bill by use."
+msgstr ""
+"Choose Mapbox GL JS, Google Maps or ArcGIS when the organisation already "
+"has an account. Each one needs it, and Mapbox and Google bill by use."
+
+msgid "To draw and edit shapes, Terra Draw works with all of them."
+msgstr "To draw and edit shapes, Terra Draw works with all of them."
+
+msgid "WebGL, and a field that moves fast"
+msgstr "WebGL, and a field that moves fast"
+
+msgid ""
+"Leaflet draws each shape in SVG or on a 2D canvas. MapLibre GL JS, Mapbox "
+"GL JS, the WebGL layers of OpenLayers and deck.gl hand the shapes to the "
+"graphics card through WebGL, so zooming and panning stay smooth with many "
+"detailed boundaries or many thousands of points. WebGPU, the successor of "
+"WebGL, is arriving in browsers and libraries."
+msgstr ""
+"Leaflet draws each shape in SVG or on a 2D canvas. MapLibre GL JS, Mapbox "
+"GL JS, the WebGL layers of OpenLayers and deck.gl hand the shapes to the "
+"graphics card through WebGL, so zooming and panning stay smooth with many "
+"detailed boundaries or many thousands of points. WebGPU, the successor of "
+"WebGL, is arriving in browsers and libraries."
+
+msgid ""
+"Web and cloud GIS change quickly. Cloud optimised formats, such as PMTiles "
+"for tiles and Cloud Optimized GeoTIFF for rasters, let a browser read only "
+"the part of a large file it shows, straight from web storage and without a "
+"GIS server. Heavy analysis moves to services such as Earth Engine. The "
+"libraries, terms and figures below are those of December 2026. Check them "
+"again before you choose."
+msgstr ""
+"Web and cloud GIS change quickly. Cloud optimised formats, such as PMTiles "
+"for tiles and Cloud Optimized GeoTIFF for rasters, let a browser read only "
+"the part of a large file it shows, straight from web storage and without a "
+"GIS server. Heavy analysis moves to services such as Earth Engine. The "
+"libraries, terms and figures below are those of December 2026. Check them "
+"again before you choose."
+
+msgid "Library"
+msgstr "Library"
+
+msgid "Use it for"
+msgstr "Use it for"
+
+msgid "In a DHIS2 app"
+msgstr "In a DHIS2 app"
+
+msgid "Terms"
+msgstr "Terms"
+
+msgid "Downloads a week"
+msgstr "Downloads a week"
+
+msgid "A saved map, any layer type, rendered by the Maps app plugin."
+msgstr "A saved map, any layer type, rendered by the Maps app plugin."
+
+msgid "The app sends only visualization = { id }, so it needs no map query."
+msgstr "The app sends only visualization = { id }, so it needs no map query."
+
+msgid ""
+"The plugin loads the map and its layers itself, so the app never sees them "
+"and cannot change them."
+msgstr ""
+"The plugin loads the map and its layers itself, so the app never sees them "
+"and cannot change them."
+
+msgid "The same saved map, loaded the way the Dashboard app loads a map item."
+msgstr "The same saved map, loaded the way the Dashboard app loads a map item."
+
+msgid ""
+"The app loads the map and its layers with the Dashboard app fields and "
+"sends them in visualization."
+msgstr ""
+"The app loads the map and its layers with the Dashboard app fields and "
+"sends them in visualization."
+
+msgid ""
+"The plugin draws the layers it gets, so the app can filter or change them "
+"first, as the next examples do."
+msgstr ""
+"The plugin draws the layers it gets, so the app can filter or change them "
+"first, as the next examples do."
+
+msgid "Could not load the map"
+msgstr "Could not load the map"
+
+msgid ""
+"A saved map with a period and org unit filter, applied as a dashboard "
+"applies them."
+msgstr ""
+"A saved map with a period and org unit filter, applied as a dashboard "
+"applies them."
+
+msgid ""
+"The app writes the filters into the thematic and event layers and sends the "
+"map again."
+msgstr ""
+"The app writes the filters into the thematic and event layers and sends the "
+"map again."
+
+msgid "The plugin reloads those layers in place, in the same iframe."
+msgstr "The plugin reloads those layers in place, in the same iframe."
+
+msgid ""
+"No filterable layer. Dashboard filters only apply to thematic and event "
+"layers."
+msgstr ""
+"No filterable layer. Dashboard filters only apply to thematic and event "
+"layers."
+
+msgid "Period filter"
+msgstr "Period filter"
+
+msgid "Org unit filter"
+msgstr "Org unit filter"
+
+msgid "No org units found"
+msgstr "No org units found"
+
+msgid "Apply"
+msgstr "Apply"
+
+msgid "Clear"
+msgstr "Clear"
+
+msgid "Wide"
+msgstr "Wide"
+
+msgid "Small"
+msgstr "Small"
+
+msgid ""
+"A saved map resized with the size buttons, by dragging its bottom right "
+"corner, or in fullscreen."
+msgstr ""
+"A saved map resized with the size buttons, by dragging its bottom right "
+"corner, or in fullscreen."
+
+msgid "The app only changes the width and height of the iframe."
+msgstr "The app only changes the width and height of the iframe."
+
+msgid "The plugin fits the map to the new size, in the same iframe."
+msgstr "The plugin fits the map to the new size, in the same iframe."
+
+msgid "View fullscreen"
+msgstr "View fullscreen"
+
+msgid ""
+"Size {{width}} × {{height}}. Drag the bottom right corner to resize; press "
+"Esc to leave fullscreen."
+msgstr ""
+"Size {{width}} × {{height}}. Drag the bottom right corner to resize; press "
+"Esc to leave fullscreen."
+
+msgid ""
+"A saved map with the map controls you tick, such as measure for "
+"straight-line distances."
+msgstr ""
+"A saved map with the map controls you tick, such as measure for "
+"straight-line distances."
+
+msgid "The app sends them in visualization.controls."
+msgstr "The app sends them in visualization.controls."
+
+msgid ""
+"The plugin adds controls only when it creates the map, so each change gets "
+"a new iframe."
+msgstr ""
+"The plugin adds controls only when it creates the map, so each change gets "
+"a new iframe."
+
+msgid "Controls"
+msgstr "Controls"
+
+msgid ""
+"A thematic map of an indicator for a period and an org unit level, with "
+"optional boundaries, never saved."
+msgstr ""
+"A thematic map of an indicator for a period and an org unit level, with "
+"optional boundaries, never saved."
+
+msgid ""
+"The app builds the layers in the shape the Maps app saves them and sends "
+"the map without an id."
+msgstr ""
+"The app builds the layers in the shape the Maps app saves them and sends "
+"the map without an id."
+
+msgid ""
+"The plugin reloads the layers in place when the period or level changes. A "
+"new indicator or boundary choice gets a new iframe."
+msgstr ""
+"The plugin reloads the layers in place when the period or level changes. A "
+"new indicator or boundary choice gets a new iframe."
+
+msgid "Boundaries on top"
+msgstr "Boundaries on top"
+
+msgid "None"
+msgstr "None"
+
+msgid ""
+"A saved chart or pivot table shown as a map, as with \"Open as map\" in "
+"Data Visualizer."
+msgstr ""
+"A saved chart or pivot table shown as a map, as with \"Open as map\" in "
+"Data Visualizer."
+
+msgid ""
+"The app checks that the chart has a data, an org unit and a period "
+"dimension, and sends it without its id."
+msgstr ""
+"The app checks that the chart has a data, an org unit and a period "
+"dimension, and sends it without its id."
+
+msgid "The plugin turns the first data item of the chart into a thematic layer."
+msgstr "The plugin turns the first data item of the chart into a thematic layer."
+
+msgid "Visualization"
+msgstr "Visualization"
+
+msgid "Choose a chart or pivot table"
+msgstr "Choose a chart or pivot table"
+
+msgid "No visualizations found"
+msgstr "No visualizations found"
+
+msgid "Could not load the visualization"
+msgstr "Could not load the visualization"
+
+msgid ""
+"This visualization cannot be viewed as a map. It needs a data, an org unit "
+"and a period dimension, and it has no {{dimensions}} dimension."
+msgstr ""
+"This visualization cannot be viewed as a map. It needs a data, an org unit "
+"and a period dimension, and it has no {{dimensions}} dimension."
+
+msgid "The plugin could not show this visualization as a map."
+msgstr "The plugin could not show this visualization as a map."
+
+msgid ""
+"One saved map for each quarter of its year, or of last year when its period "
+"is relative."
+msgstr ""
+"One saved map for each quarter of its year, or of last year when its period "
+"is relative."
+
+msgid ""
+"The app writes a quarter as period filter into copies of the map and "
+"renders one plugin per quarter."
+msgstr ""
+"The app writes a quarter as period filter into copies of the map and "
+"renders one plugin per quarter."
+
+msgid ""
+"Each plugin is an iframe that loads the Maps app and its data, so four maps "
+"cost four plugin loads."
+msgstr ""
+"Each plugin is an iframe that loads the Maps app and its data, so four maps "
+"cost four plugin loads."
+
+msgid ""
+"No filterable layer. The period filter only applies to thematic and event "
+"layers, so all maps are the same."
+msgstr ""
+"No filterable layer. The period filter only applies to thematic and event "
+"layers, so all maps are the same."
+
+msgid "As saved"
+msgstr "As saved"
+
+msgid "OSM Light"
+msgstr "OSM Light"
+
+msgid "OSM Detailed"
+msgstr "OSM Detailed"
+
+msgid "No basemap"
+msgstr "No basemap"
+
+msgid ""
+"A saved map whose layer visibility, layer opacity and basemap are set from "
+"this page."
+msgstr ""
+"A saved map whose layer visibility, layer opacity and basemap are set from "
+"this page."
+
+msgid ""
+"The app rewrites the layers and the basemap it sends, and lists the "
+"basemaps an administrator added."
+msgstr ""
+"The app rewrites the layers and the basemap it sends, and lists the "
+"basemaps an administrator added."
+
+msgid ""
+"The plugin changes the basemap in place, but a layer change gets a new "
+"iframe. The toggles in its own legend stay inside the plugin."
+msgstr ""
+"The plugin changes the basemap in place, but a layer change gets a new "
+"iframe. The toggles in its own legend stay inside the plugin."
+
+msgid "Basemap"
+msgstr "Basemap"
+
+msgid "Opacity"
+msgstr "Opacity"
+
+msgid ""
+"WorldPop population for a year, summed per org unit at a level. Click an "
+"org unit to see its total."
+msgstr ""
+"WorldPop population for a year, summed per org unit at a level. Click an "
+"org unit to see its total."
+
+msgid ""
+"The app builds the Earth Engine layer in code, in the shape the Maps app "
+"saves it."
+msgstr ""
+"The app builds the Earth Engine layer in code, in the shape the Maps app "
+"saves it."
+
+msgid ""
+"The plugin gets the tiles and totals from Google Earth Engine, with the "
+"instance's service account."
+msgstr ""
+"The plugin gets the tiles and totals from Google Earth Engine, with the "
+"instance's service account."
+
+msgid "This instance has no Earth Engine access"
+msgstr "This instance has no Earth Engine access"
+
+msgid "Earth Engine layers need a Google service account on the DHIS2 server."
+msgstr "Earth Engine layers need a Google service account on the DHIS2 server."
+
+msgid "Google service account configuration"
+msgstr "Google service account configuration"
+
+msgid "Year"
+msgstr "Year"
+
+msgid "All at level {{level}}"
+msgstr "All at level {{level}}"
+
+msgid "The facilities of a group in an area, with rings at the distances you tick."
+msgstr "The facilities of a group in an area, with rings at the distances you tick."
+
+msgid ""
+"The app stacks one facility layer per distance, the largest and lightest "
+"first, the facilities on top."
+msgstr ""
+"The app stacks one facility layer per distance, the largest and lightest "
+"first, the facilities on top."
+
+msgid ""
+"The plugin draws one straight-line buffer per facility layer, not by road "
+"distance or travel time."
+msgstr ""
+"The plugin draws one straight-line buffer per facility layer, not by road "
+"distance or travel time."
+
+msgid "No org unit groups found"
+msgstr "No org unit groups found"
+
+msgid "Rings"
+msgstr "Rings"
+
+msgid ""
+"The legend names every facility layer Facilities. Its rings differ by their "
+"buffer line, such as 5000 m buffer."
+msgstr ""
+"The legend names every facility layer Facilities. Its rings differ by their "
+"buffer line, such as 5000 m buffer."
+
+msgid "Districts"
+msgstr "Districts"
+
+msgid "Fill color"
+msgstr "Fill color"
+
+msgid "Line/stroke color"
+msgstr "Line/stroke color"
+
+msgid "Line/stroke width"
+msgstr "Line/stroke width"
+
+msgid "Point radius"
+msgstr "Point radius"
+
+msgid "Ad hoc layers"
+msgstr "Ad hoc layers"
+
+msgid "Demo catchments"
+msgstr "Demo catchments"
+
+msgid ""
+"Your own layers on a map, such as catchment areas, villages or another tile "
+"service."
+msgstr ""
+"Your own layers on a map, such as catchment areas, villages or another tile "
+"service."
+
+msgid ""
+"The app builds a layer from an overlay registered in DHIS2, or from its own "
+"URL without registering it."
+msgstr ""
+"The app builds a layer from an overlay registered in DHIS2, or from its own "
+"URL without registering it."
+
+msgid ""
+"The plugin fetches each tile or GeoJSON URL from the browser, so the server "
+"must allow CORS."
+msgstr ""
+"The plugin fetches each tile or GeoJSON URL from the browser, so the server "
+"must allow CORS."
+
+msgid "Registered overlays"
+msgstr "Registered overlays"
+
+msgid ""
+"The overlays an administrator added in Maintenance as external map layers, "
+"drawn over the district boundaries. The README shows how to add the demo "
+"ones."
+msgstr ""
+"The overlays an administrator added in Maintenance as external map layers, "
+"drawn over the district boundaries. The README shows how to add the demo "
+"ones."
+
+msgid "Could not load overlays"
+msgstr "Could not load overlays"
+
+msgid "No overlays on this instance"
+msgstr "No overlays on this instance"
+
+msgid "Register an external map layer as an overlay to show it here."
+msgstr "Register an external map layer as an overlay to show it here."
+
+msgid "Overlay"
+msgstr "Overlay"
+
+msgid "Ad hoc layers, not registered"
+msgstr "Ad hoc layers, not registered"
+
+msgid ""
+"OpenTopoMap tiles and demo catchment areas from a GeoJSON file on GitHub, "
+"passed as layer configs without an id, so nothing is stored in DHIS2. A "
+"GeoJSON file on the DHIS2 server itself has to go through a route "
+"(/api/routes)."
+msgstr ""
+"OpenTopoMap tiles and demo catchment areas from a GeoJSON file on GitHub, "
+"passed as layer configs without an id, so nothing is stored in DHIS2. A "
+"GeoJSON file on the DHIS2 server itself has to go through a route "
+"(/api/routes)."
+
+msgid ""
+"A click on a GeoJSON feature does nothing in the plugin, while the Maps app "
+"shows its properties. Large GeoJSON files load slowly, so serve simplified "
+"geometry."
+msgstr ""
+"A click on a GeoJSON feature does nothing in the plugin, while the Maps app "
+"shows its properties. Large GeoJSON files load slowly, so serve simplified "
+"geometry."
+
+msgid "No filterable layer"
+msgstr "No filterable layer"
+
+msgid "This month"
+msgstr "This month"
+
+msgid "Last month"
+msgstr "Last month"
+
+msgid "Last 3 months"
+msgstr "Last 3 months"
+
+msgid "This quarter"
+msgstr "This quarter"
+
+msgid "Last quarter"
+msgstr "Last quarter"
+
+msgid "Quarter {{quarter}} {{year}}"
+msgstr "Quarter {{quarter}} {{year}}"
+
+msgctxt "ORGUNIT)."
+msgid ""
+"Rows of data item, org unit id and value, for the org units at the level "
+"under the user’s org units (USER"
+msgstr ""
+"Rows of data item, org unit id and value, for the org units at the level "
+"under the user’s org units (USER_ORGUNIT)."
+
+msgctxt "Application title"
+msgid "__MANIFEST_APP_TITLE"
+msgstr "Maps plugin demo"
+
+msgctxt "Application description"
+msgid "__MANIFEST_APP_DESCRIPTION"
+msgstr "Renders saved maps with the DHIS2 Maps app plugin"

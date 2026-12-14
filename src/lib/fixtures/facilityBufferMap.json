@@ -1,0 +1,49 @@
+{
+    "id": "kIAUN3dInEz",
+    "name": "E2E - Facilities Layer",
+    "basemaps": [
+        {
+            "id": "osmLight",
+            "opacity": 1.0,
+            "hidden": false
+        }
+    ],
+    "mapViews": [
+        {
+            "id": "vFVXVU7cgGu",
+            "name": "Facilities",
+            "layer": "facility",
+            "opacity": 1.0,
+            "areaRadius": 5000,
+            "organisationUnitGroupSet": {
+                "id": "J5jldMd8OHv"
+            },
+            "config": null,
+            "columns": [
+                {
+                    "dimensionType": "DATA_X",
+                    "items": [],
+                    "dimension": "dx"
+                }
+            ],
+            "rows": [
+                {
+                    "dimensionType": "ORGANISATION_UNIT",
+                    "items": [
+                        {
+                            "dimensionItemType": "ORGANISATION_UNIT",
+                            "id": "Vth0fbpFcsO",
+                            "name": "Kono"
+                        },
+                        {
+                            "id": "LEVEL-4",
+                            "name": "LEVEL-4"
+                        }
+                    ],
+                    "dimension": "ou"
+                }
+            ],
+            "filters": []
+        }
+    ]
+}

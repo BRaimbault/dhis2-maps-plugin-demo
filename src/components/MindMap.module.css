@@ -1,0 +1,60 @@
+.mindMap {
+  position: relative;
+  margin-top: 16px;
+}
+
+.links {
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: visible;
+  fill: none;
+  stroke: #a0adba;
+  stroke-width: 1.5;
+}
+
+/* Positioned by its vertical center */
+.node {
+  position: absolute;
+  box-sizing: border-box;
+  transform: translateY(-50%);
+  padding: 5px 10px;
+  border: 1px solid #d5dde5;
+  border-radius: 4px;
+  background: #fff;
+  line-height: 1.35;
+}
+
+.root {
+  padding: 10px 12px;
+  background: #f3f5f7;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.branch {
+  border-color: #93bbe6;
+  background: #eaf3fc;
+  font-weight: 600;
+}
+
+.group {
+  color: #4a5768;
+}
+
+.leaf {
+  color: #0d5baa;
+  text-decoration: none;
+}
+
+.leaf:hover {
+  border-color: #0d5baa;
+  background: #eaf3fc;
+}
+
+.note {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  color: #4a5768;
+}

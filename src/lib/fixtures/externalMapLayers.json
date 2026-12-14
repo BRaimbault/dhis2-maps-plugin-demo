@@ -1,0 +1,30 @@
+{
+    "externalMapLayers": [
+        {
+            "mapService": "GEOJSON_URL",
+            "url": "https://raw.githubusercontent.com/martynafford/natural-earth-geojson/master/110m/cultural/ne_110m_admin_0_countries.json",
+            "imageFormat": "PNG",
+            "mapLayerPosition": "OVERLAY",
+            "id": "hSoaLqV8UUf",
+            "name": "GeoJSON Test"
+        },
+        {
+            "mapService": "XYZ",
+            "url": "https://cartodb-basemaps-{s}.global.ssl.fastly.net/light_only_labels/{z}/{x}/{y}.png",
+            "attribution": "&copy; <a href=\\\"http://www.openstreetmap.org/copyright\\\">OpenStreetMap</a>, <a href=\\\"https://carto.com/attributions\\\">CARTO</a>",
+            "imageFormat": "PNG",
+            "mapLayerPosition": "OVERLAY",
+            "id": "suB1SFdc6RD",
+            "name": "Labels overlay"
+        },
+        {
+            "mapService": "WMS",
+            "url": "https://data.malariaatlas.org/geoserver/Malaria/wms",
+            "layers": "Malaria%3A202508_Global_Pf_Parasite_Rate",
+            "imageFormat": "PNG",
+            "mapLayerPosition": "OVERLAY",
+            "id": "BUBcjg9tbpa",
+            "name": "Malaria Pf"
+        }
+    ]
+}

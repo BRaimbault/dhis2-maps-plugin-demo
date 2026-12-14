@@ -1,0 +1,24 @@
+.layout {
+  display: flex;
+  height: 100%;
+  font-size: 14px;
+}
+
+.nav {
+  flex: 0 0 240px;
+  overflow-y: auto;
+  border-right: 1px solid #d5dde5;
+  background: #fff;
+}
+
+.navTitle {
+  margin: 16px 12px 8px;
+  font-size: 16px;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  overflow: auto;
+  padding: 24px;
+}

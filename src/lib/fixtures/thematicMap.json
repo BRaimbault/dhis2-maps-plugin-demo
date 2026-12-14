@@ -1,0 +1,71 @@
+{
+    "id": "XkSCAw98Ucx",
+    "name": "Testing - Equal counts unexpected result",
+    "basemaps": [
+        {
+            "id": "osmLight",
+            "opacity": 1.0,
+            "hidden": false
+        }
+    ],
+    "mapViews": [
+        {
+            "name": "VCCT post-test couns rate",
+            "regressionType": "NONE",
+            "rawPeriods": ["LAST_12_MONTHS"],
+            "sortOrder": 0,
+            "topLimit": 0,
+            "digitGroupSeparator": "SPACE",
+            "hideEmptyRowItems": "NONE",
+            "layer": "thematic",
+            "method": 3,
+            "classes": 5,
+            "colorScale": "#ffffd4,#fed98e,#fe9929,#d95f0e,#993404",
+            "opacity": 0.9,
+            "eventPointRadius": 0,
+            "renderingStrategy": "SINGLE",
+            "thematicMapType": "CHOROPLETH",
+            "parentLevel": 0,
+            "filters": [
+                {
+                    "dimensionType": "PERIOD",
+                    "items": [
+                        {
+                            "dimensionItemType": "PERIOD",
+                            "id": "LAST_12_MONTHS",
+                            "name": "LAST_12_MONTHS"
+                        }
+                    ],
+                    "dimension": "pe"
+                }
+            ],
+            "columns": [
+                {
+                    "dimensionType": "DATA_X",
+                    "items": [
+                        {
+                            "dimensionItemType": "INDICATOR",
+                            "name": "VCCT post-test counselling rate",
+                            "id": "lZZxDlIsvTc"
+                        }
+                    ],
+                    "dimension": "dx"
+                }
+            ],
+            "rows": [
+                {
+                    "dimensionType": "ORGANISATION_UNIT",
+                    "items": [
+                        {
+                            "id": "LEVEL-4",
+                            "name": "LEVEL-4"
+                        }
+                    ],
+                    "dimension": "ou"
+                }
+            ],
+            "id": "IZFcTmYFB3d",
+            "periods": []
+        }
+    ]
+}
